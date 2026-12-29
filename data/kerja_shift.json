@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ks_001",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "来週のシフトを確認したいです",
+    "romaji": "Raishuu no shifuto wo kakunin shitai desu",
+    "id_mean": "Saya ingin mengecek jadwal shift minggu depan.",
+    "context": "Gunakan saat menanyakan jadwal kerja terbaru ke manajer atau leader.",
+    "isFree": false
+  },
+  {
+    "id": "ks_002",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "この日のシフトを交代してもらえますか？",
+    "romaji": "Kono hi no shifuto wo koutai shite moraemasu ka?",
+    "id_mean": "Apakah shift hari ini bisa ditukar dengan orang lain?",
+    "context": "Tanyakan sopan kepada rekan kerja atau atasan jika ada keperluan mendadak.",
+    "isFree": false
+  },
+  {
+    "id": "ks_003",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "体調不良のため、今日お休みをいただけますか？",
+    "romaji": "Taichou furyou no tame, kyou oyasumi wo itadakemasu ka?",
+    "id_mean": "Karena kondisi badan kurang sehat, bolehkah saya izin libur hari ini?",
+    "context": "Hubungi tempat kerja seawal mungkin sebelum jam shift dimulai (minimal 1–2 jam sebelumnya).",
+    "isFree": false
+  },
+  {
+    "id": "ks_004",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "電車が遅れていて、10分ほど遅刻します",
+    "romaji": "Densha ga okurete ite, juppun hodo chikoku shimasu",
+    "id_mean": "Keretanya terlambat, jadi saya akan telat sekitar 10 menit.",
+    "context": "Segera telepon atau chat atasan jika terlambat; minta surat bukti telat (chien shoumeisho) di stasiun.",
+    "isFree": false
+  },
+  {
+    "id": "ks_005",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "機械の調子が悪いです。確認をお願いします",
+    "romaji": "Kikai no choushi ga warui desu. Kakunin wo onegaishimasu",
+    "id_mean": "Mesinnya bermasalah. Tolong bantu dicek.",
+    "context": "Laporkan segera ke leader/senpai (hou-ren-sou) sebelum terjadi kerusakan lebih parah.",
+    "isFree": false
+  },
+  {
+    "id": "ks_006",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "すみません、やり方をもう一度教えていただけますか？",
+    "romaji": "Sumimasen, yarikata wo mou ichido oshiete itadakemasu ka?",
+    "id_mean": "Permisi, bolehkah ajarkan cara mengerjakannya sekali lagi?",
+    "context": "Lebih baik bertanya ulang daripada salah langkah saat bekerja.",
+    "isFree": false
+  },
+  {
+    "id": "ks_007",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "休憩に入ってもよろしいでしょうか？",
+    "romaji": "Kyuukei ni haitte mo yoroshii deshou ka?",
+    "id_mean": "Apakah saya boleh mulai istirahat sekarang?",
+    "context": "Selalu konfirmasi ke atasan atau rekan jaga sebelum meninggalkan pos untuk istirahat.",
+    "isFree": false
+  },
+  {
+    "id": "ks_008",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "本日の作業はすべて終わりました",
+    "romaji": "Honjitsu no sagyou wa subete owarimashita",
+    "id_mean": "Semua pekerjaan hari ini sudah selesai.",
+    "context": "Laporkan ke atasan sebelum bersiap pulang atau menanyakan apakah ada tugas tambahan.",
+    "isFree": false
+  },
+  {
+    "id": "ks_009",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "今日は残業が必要ですか？",
+    "romaji": "Kyou wa zangyou ga hitsuyou desu ka?",
+    "id_mean": "Apakah hari ini perlu lembur?",
+    "context": "Gunakan untuk memastikan apakah ada jam kerja tambahan setelah shift reguler selesai.",
+    "isFree": false
+  },
+  {
+    "id": "ks_010",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "お疲れ様でした。お先に失礼します",
+    "romaji": "Otsukaresama deshita. Osaki ni shitsurei shimasu",
+    "id_mean": "Terima kasih atas kerja kerasnya. Saya permisi pulang duluan.",
+    "context": "Kalimat wajib saat pulang kerja ketika rekan atau atasan masih berada di tempat kerja.",
+    "isFree": false
+  }
+]

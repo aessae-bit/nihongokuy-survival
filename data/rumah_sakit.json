@@ -1,0 +1,102 @@
+[
+  {
+    "id": "rs_hosp_001",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "初診です。予約はしていません",
+    "romaji": "Shoshin desu. Yoyaku wa shite imasen",
+    "id_mean": "Ini kunjungan pertama saya. Saya belum membuat janji.",
+    "context": "Ucapkan di meja resepsionis saat datang berobat pertama kali tanpa reservasi.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_002",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "マイナンバーカード（健康保険証）を持っています",
+    "romaji": "Mai nanbaa kaado (kenkou hokenshou) wo motte imasu",
+    "id_mean": "Saya membawa kartu MyNumber / kartu asuransi kesehatan.",
+    "context": "Serahkan kartu asuransi saat registrasi agar biaya berobat ditanggung 70%.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_003",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "昨日から熱と咳が出ています",
+    "romaji": "Kinou kara netsu to seki ga dete imasu",
+    "id_mean": "Sejak kemarin saya demam dan batuk.",
+    "context": "Sampaikan gejala utama beserta sejak kapan keluhan mulai muncul.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_004",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "お腹が痛くて、吐き気があります",
+    "romaji": "Onaka ga itakute, hakike ga arimasu",
+    "id_mean": "Perut saya sakit dan terasa mual.",
+    "context": "Berguna saat mengalami gangguan pencernaan atau keracunan makanan.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_005",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "頭がズキズキ痛みます",
+    "romaji": "Atama ga zukizuki itamimasu",
+    "id_mean": "Kepala saya sakit berdenyut-denyut.",
+    "context": "'Zukizuki' menggambarkan rasa nyeri berdenyut seperti migrain atau sakit kepala berat.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_006",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "薬のアレルギーはありません",
+    "romaji": "Kusuri no arerugii wa arimasen",
+    "id_mean": "Saya tidak memiliki alergi obat.",
+    "context": "Jika punya alergi obat tertentu, ganti 'arimasen' menjadi 'ga arimasu' lalu sebutkan namanya.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_007",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "今、飲んでいる薬はありません",
+    "romaji": "Ima, nonde iru kusuri wa arimasen",
+    "id_mean": "Saat ini saya tidak sedang mengonsumsi obat apa pun.",
+    "context": "Dokter atau apoteker selalu menanyakan riwayat obat yang sedang diminum.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_008",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "診断書を書いていただけますか？",
+    "romaji": "Shindansho wo kaite itadakemasu ka?",
+    "id_mean": "Bisakah Anda buatkan surat keterangan dokter?",
+    "context": "Diperlukan jika perusahaan/kampus meminta surat resmi untuk izin sakit (biasanya ada biaya tambahan).",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_009",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "処方箋を持ってきました",
+    "romaji": "Shohousen wo motte kimashita",
+    "id_mean": "Saya membawa resep dokter.",
+    "context": "Ucapkan saat menyerahkan kertas resep dari rumah sakit ke apotek (yakkyoku) di luar.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_010",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "この薬は食後に飲みますか？",
+    "romaji": "Kono kusuri wa shokugo ni nomimasu ka?",
+    "id_mean": "Apakah obat ini diminum setelah makan?",
+    "context": "Pastikan aturan minum obat dengan apoteker: 'shokuzen' (sebelum makan) atau 'shokugo' (sesudah makan).",
+    "isFree": false
+  }
+]

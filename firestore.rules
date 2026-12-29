@@ -17,6 +17,19 @@ rules_version = '2';
 //   - createdAt: timestamp (required, immutable on update)
 //   - note: string (required, 0-1000 chars)
 //
+// Collection: phrases
+// Document ID: {phraseId}
+// Fields:
+//   - category: string (required, 1-64 chars)
+//   - tab: string (required, 1-64 chars)
+//   - jp: string (required, 1-500 chars)
+//   - romaji: string (required, 1-500 chars)
+//   - id_mean: string (required, 1-500 chars)
+//   - context: string (required, 0-1000 chars, can be empty string)
+//   - isFree: bool (required)
+//   - createdAt: timestamp (required, immutable on update)
+//   - updatedAt: timestamp (required)
+//
 // Note: This app uses custom username/password authentication stored
 // directly in Firestore (without Firebase Auth).
 //
@@ -84,9 +97,36 @@ service cloud.firestore {
              // Display name and note must be strings with DoS length bounds
              validStringLength('displayName', 0, 100) &&
              validStringLength('note', 0, 1000) &&
-             // Status and timestamp types
-             data.isActive is bool &&
-             data.createdAt is timestamp;
+              // Status and timestamp types
+              data.isActive is bool &&
+              data.createdAt is timestamp;
+    }
+
+    function isValidPhrase() {
+      let data = request.resource.data;
+      let allowedFields = [
+        'category',
+        'tab',
+        'jp',
+        'romaji',
+        'id_mean',
+        'context',
+        'isFree',
+        'createdAt',
+        'updatedAt'
+      ];
+
+      return hasOnlyAllowedFields(allowedFields) &&
+             hasRequiredFields(allowedFields) &&
+             validStringLength('category', 1, 64) &&
+             validStringLength('tab', 1, 64) &&
+             validStringLength('jp', 1, 500) &&
+             validStringLength('romaji', 1, 500) &&
+             validStringLength('id_mean', 1, 500) &&
+             validStringLength('context', 0, 1000) &&
+             data.isFree is bool &&
+             data.createdAt is timestamp &&
+             data.updatedAt is timestamp;
     }
 
     // ===============================================================
@@ -107,6 +147,21 @@ service cloud.firestore {
 
       // Protect primary 'saii' admin account from deletion
       allow delete: if accountId != 'saii';
+    }
+
+    match /phrases/{phraseId} {
+      // Web app reads phrases live for display on the main page and in the Admin panel
+      allow get, list: if true;
+
+      // Create new phrases with strict schema & type validation
+      allow create: if isValidPhrase();
+
+      // Update existing phrases with strict schema & type validation while preserving createdAt
+      allow update: if isValidPhrase() &&
+                       areImmutableFieldsUnchanged(['createdAt']);
+
+      // Delete phrases from Admin panel
+      allow delete: if true;
     }
 
     // Default deny all other collections

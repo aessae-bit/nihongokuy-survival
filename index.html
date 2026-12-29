@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
   <meta name="theme-color" content="#0f172a" />
-  <meta name="description" content="Nihongo Kuy — Survival Japanese: frasa bahasa Jepang praktis untuk Konbini, Restoran, Kerja, Klinik, Apartemen, Kansai-ben & Gaul." />
+  <meta name="description" content="Nihongo Kuy — Survival Japanese: frasa bahasa Jepang praktis untuk Konbini, Restoran, Rumah Sakit, Kerja & Shift, Apartemen, Kansai-ben & Gaul." />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <link rel="manifest" href="/manifest.json" />
@@ -61,6 +61,12 @@
       <button data-tab="Survival" class="tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-slate-800 text-slate-300 hover:text-white">
         🧭 Survival
       </button>
+      <button data-tab="Rumah Sakit" class="tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-slate-800 text-slate-300 hover:text-white">
+        🏥 Rumah Sakit
+      </button>
+      <button data-tab="Kerja & Shift" class="tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-slate-800 text-slate-300 hover:text-white">
+        ⏰ Kerja &amp; Shift
+      </button>
       <button data-tab="Dialek" class="tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-slate-800 text-slate-300 hover:text-white">
         🗣️ Kansai &amp; Gaul
       </button>
@@ -68,7 +74,7 @@
         ⭐ Favorit
       </button>
       <button id="admin-tab-btn" data-tab="Admin" class="hidden tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-amber-500/20 text-amber-300 border border-amber-500/40 hover:bg-amber-500/30">
-        🛡️ Admin Akun
+        🛡️ Admin
       </button>
     </nav>
   </header>
@@ -76,7 +82,7 @@
   <!-- MAIN CONTENT -->
   <main class="flex-1 max-w-3xl w-full mx-auto px-4 py-4 space-y-4">
 
-    <!-- ACCOUNT STATUS BANNER (MOBILE) -->
+    <!-- ACCOUNT STATUS BANNER -->
     <div id="status-banner" class="flex items-center justify-between gap-3 bg-white border border-slate-200 rounded-2xl px-4 py-2.5 shadow-sm">
       <div class="min-w-0">
         <p id="status-title" class="text-xs font-bold text-slate-800 truncate">Mode Tamu (10 Kalimat Gratis)</p>
@@ -112,63 +118,148 @@
 
     <!-- ADMIN PANEL SECTION -->
     <section id="admin-section" class="hidden space-y-4">
-      <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm space-y-3">
-        <div class="flex items-center justify-between">
-          <div>
-            <h2 class="text-sm font-extrabold text-slate-900">Tambah / Edit Akun</h2>
-            <p class="text-xs text-slate-500">Perubahan langsung tersimpan real-time ke Cloud Firestore.</p>
-          </div>
-          <button id="admin-reset-form" type="button" class="text-xs font-bold text-slate-500 hover:text-slate-800">Reset</button>
-        </div>
-
-        <form id="admin-account-form" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div>
-            <label class="block text-[11px] font-bold text-slate-600 mb-1">Username (lowercase)</label>
-            <input id="adm-username" type="text" required placeholder="contoh: budi01"
-              class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500" />
-          </div>
-          <div>
-            <label class="block text-[11px] font-bold text-slate-600 mb-1">Password</label>
-            <input id="adm-password" type="text" required placeholder="minimal 1 karakter"
-              class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500" />
-          </div>
-          <div>
-            <label class="block text-[11px] font-bold text-slate-600 mb-1">Nama Tampilan</label>
-            <input id="adm-display" type="text" placeholder="contoh: Budi Santoso"
-              class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500" />
-          </div>
-          <div>
-            <label class="block text-[11px] font-bold text-slate-600 mb-1">Role Akses</label>
-            <select id="adm-role" class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl bg-white focus:outline-none focus:ring-2 focus:ring-rose-500">
-              <option value="premium">premium (Akses Semua)</option>
-              <option value="free">free (Hanya Gratis)</option>
-              <option value="admin">admin (Full + Kelola Akun)</option>
-            </select>
-          </div>
-          <div class="sm:col-span-2">
-            <label class="block text-[11px] font-bold text-slate-600 mb-1">Catatan</label>
-            <input id="adm-note" type="text" placeholder="contoh: Batch 1 / Telegram @budi"
-              class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500" />
-          </div>
-          <div class="sm:col-span-2 flex items-center justify-between pt-1">
-            <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 cursor-pointer">
-              <input id="adm-active" type="checkbox" checked class="w-4 h-4 accent-rose-500 rounded" />
-              Akun Aktif
-            </label>
-            <button type="submit" id="adm-submit-btn"
-              class="px-4 py-2 rounded-xl text-xs font-bold bg-slate-900 hover:bg-slate-800 text-white shadow-sm transition">
-              Simpan Akun
-            </button>
-          </div>
-        </form>
+      <!-- ADMIN SUB-TABS -->
+      <div class="grid grid-cols-2 gap-2 bg-white border border-slate-200 p-1.5 rounded-2xl shadow-sm">
+        <button id="adm-subtab-accounts" type="button" class="py-2 px-3 rounded-xl text-xs font-extrabold bg-slate-900 text-white shadow-sm transition">
+          👥 Kelola Akun
+        </button>
+        <button id="adm-subtab-phrases" type="button" class="py-2 px-3 rounded-xl text-xs font-extrabold text-slate-600 hover:bg-slate-100 transition">
+          📝 Kelola Kalimat
+        </button>
       </div>
 
-      <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm space-y-3">
-        <div class="flex items-center justify-between">
-          <h2 class="text-sm font-extrabold text-slate-900">Daftar Akun (<span id="adm-count">0</span>)</h2>
-          <span class="text-[11px] font-semibold text-emerald-600">● Live Sync</span>
+      <!-- SUBPANEL 1: KELOLA AKUN -->
+      <div id="admin-accounts-panel" class="space-y-4">
+        <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm space-y-3">
+          <div class="flex items-center justify-between">
+            <div>
+              <h2 class="text-sm font-extrabold text-slate-900">Tambah / Edit Akun</h2>
+              <p class="text-xs text-slate-500">Perubahan langsung tersimpan real-time ke Cloud Firestore.</p>
+            </div>
+            <button id="admin-reset-form" type="button" class="text-xs font-bold text-slate-500 hover:text-slate-800 px-2 py-1 rounded-lg hover:bg-slate-100">Reset</button>
+          </div>
+
+          <form id="admin-account-form" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-[11px] font-bold text-slate-600 mb-1">Username (lowercase)</label>
+              <input id="adm-username" type="text" required placeholder="contoh: budi01"
+                class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-slate-600 mb-1">Password</label>
+              <input id="adm-password" type="text" required placeholder="minimal 1 karakter"
+                class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-slate-600 mb-1">Nama Tampilan</label>
+              <input id="adm-display" type="text" placeholder="contoh: Budi Santoso"
+                class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-slate-600 mb-1">Role Akses</label>
+              <select id="adm-role" class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl bg-white focus:outline-none focus:ring-2 focus:ring-rose-500">
+                <option value="premium">premium (Akses Semua)</option>
+                <option value="free">free (Hanya Gratis)</option>
+                <option value="admin">admin (Full + Kelola Akun)</option>
+              </select>
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-[11px] font-bold text-slate-600 mb-1">Catatan</label>
+              <input id="adm-note" type="text" placeholder="contoh: Batch 1 / Telegram @budi"
+                class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500" />
+            </div>
+            <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-2 pt-1">
+              <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 cursor-pointer">
+                <input id="adm-active" type="checkbox" checked class="w-4 h-4 accent-rose-500 rounded" />
+                Akun Aktif
+              </label>
+              <button type="submit" id="adm-submit-btn"
+                class="w-full sm:w-auto px-4 py-2.5 rounded-xl text-xs font-bold bg-slate-900 hover:bg-slate-800 text-white shadow-sm transition">
+                Simpan Akun
+              </button>
+            </div>
+          </form>
         </div>
-        <div id="admin-accounts-list" class="space-y-2.5"></div>
+
+        <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm space-y-3">
+          <div class="flex items-center justify-between">
+            <h2 class="text-sm font-extrabold text-slate-900">Daftar Akun (<span id="adm-count">0</span>)</h2>
+            <span class="text-[11px] font-semibold text-emerald-600">● Live Sync</span>
+          </div>
+          <div id="admin-accounts-list" class="space-y-2.5"></div>
+        </div>
+      </div>
+
+      <!-- SUBPANEL 2: KELOLA KALIMAT -->
+      <div id="admin-phrases-panel" class="hidden space-y-4">
+        <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm space-y-3">
+          <div class="flex items-center justify-between">
+            <div>
+              <h2 id="phr-form-title" class="text-sm font-extrabold text-slate-900">Tambah Kalimat Baru</h2>
+              <p class="text-xs text-slate-500">Kalimat langsung tersimpan ke Firestore &amp; muncul otomatis di halaman utama.</p>
+            </div>
+            <button id="phr-reset-form" type="button" class="text-xs font-bold text-slate-500 hover:text-slate-800 px-2 py-1 rounded-lg hover:bg-slate-100">Reset</button>
+          </div>
+
+          <form id="admin-phrase-form" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-[11px] font-bold text-slate-600 mb-1">Kategori</label>
+              <select id="phr-category" class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl bg-white focus:outline-none focus:ring-2 focus:ring-rose-500">
+                <option value="Konbini">Konbini</option>
+                <option value="Restoran">Restoran</option>
+                <option value="Sampah">Sampah</option>
+                <option value="Kerja">Kerja</option>
+                <option value="Klinik">Klinik</option>
+                <option value="Apartemen">Apartemen</option>
+                <option value="Rumah Sakit">Rumah Sakit</option>
+                <option value="Kerja & Shift">Kerja &amp; Shift</option>
+                <option value="Kansai-ben">Kansai-ben</option>
+                <option value="Gaul">Gaul</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-slate-600 mb-1">Status Akses</label>
+              <select id="phr-access" class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl bg-white focus:outline-none focus:ring-2 focus:ring-rose-500">
+                <option value="false">Premium (Khusus Akun Premium/Admin)</option>
+                <option value="true">Gratis (Terbuka untuk Semua)</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-slate-600 mb-1">Bahasa Jepang (Kanji/Kana)</label>
+              <input id="phr-jp" type="text" required placeholder="contoh: 領収書をお願いします"
+                class="w-full px-3 py-2 text-sm font-jp border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500" />
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold text-slate-600 mb-1">Romaji</label>
+              <input id="phr-romaji" type="text" required placeholder="contoh: Ryoushuusho wo onegaishimasu"
+                class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500" />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-[11px] font-bold text-slate-600 mb-1">Arti Bahasa Indonesia</label>
+              <input id="phr-mean" type="text" required placeholder="contoh: Tolong buatkan kuitansi."
+                class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500" />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-[11px] font-bold text-slate-600 mb-1">Catatan / Tips Penggunaan (opsional)</label>
+              <textarea id="phr-context" rows="2" placeholder="contoh: Ucapkan di kasir saat butuh bukti pembayaran untuk klaim kantor."
+                class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500"></textarea>
+            </div>
+            <div class="sm:col-span-2 flex justify-end pt-1">
+              <button type="submit" id="phr-submit-btn"
+                class="w-full sm:w-auto px-5 py-2.5 rounded-xl text-xs font-bold bg-rose-500 hover:bg-rose-600 text-white shadow-sm transition">
+                Simpan Kalimat
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm space-y-3">
+          <div class="flex items-center justify-between">
+            <h2 class="text-sm font-extrabold text-slate-900">Kalimat Tambahan Live (<span id="phr-count">0</span>)</h2>
+            <span class="text-[11px] font-semibold text-emerald-600">● Live Sync</span>
+          </div>
+          <div id="admin-phrases-list" class="space-y-2.5"></div>
+        </div>
       </div>
     </section>
 
@@ -216,6 +307,7 @@
       doc,
       getDoc,
       setDoc,
+      addDoc,
       updateDoc,
       deleteDoc,
       onSnapshot,
@@ -244,19 +336,51 @@
       kerja: { file: "/data/kerja.json", label: "Kerja", tab: "Survival", free: false },
       klinik: { file: "/data/klinik.json", label: "Klinik", tab: "Survival", free: false },
       apartemen: { file: "/data/apartemen.json", label: "Apartemen", tab: "Survival", free: false },
+      rumah_sakit: { file: "/data/rumah_sakit.json", label: "Rumah Sakit", tab: "Rumah Sakit", free: false },
+      kerja_shift: { file: "/data/kerja_shift.json", label: "Kerja & Shift", tab: "Kerja & Shift", free: false },
       kansai_ben: { file: "/data/kansai_ben.json", label: "Kansai-ben", tab: "Dialek", free: false },
       gaul: { file: "/data/gaul.json", label: "Gaul", tab: "Dialek", free: false }
     };
 
+    const CATEGORY_TO_KEY = {
+      "Konbini": "konbini",
+      "Restoran": "restoran",
+      "Sampah": "sampah",
+      "Kerja": "kerja",
+      "Klinik": "klinik",
+      "Apartemen": "apartemen",
+      "Rumah Sakit": "rumah_sakit",
+      "Kerja & Shift": "kerja_shift",
+      "Kansai-ben": "kansai_ben",
+      "Gaul": "gaul"
+    };
+
+    const CATEGORY_TO_TAB = {
+      "Konbini": "Survival",
+      "Restoran": "Survival",
+      "Sampah": "Survival",
+      "Kerja": "Survival",
+      "Klinik": "Survival",
+      "Apartemen": "Survival",
+      "Rumah Sakit": "Rumah Sakit",
+      "Kerja & Shift": "Kerja & Shift",
+      "Kansai-ben": "Dialek",
+      "Gaul": "Dialek"
+    };
+
     const state = {
-      user: null, // { username, role, displayName, isActive }
+      user: null,
       activeTab: "Gratis",
       activeCategory: "all",
+      adminSubTab: "accounts",
       search: "",
       cache: {},
+      customPhrases: [],
       favorites: new Set(JSON.parse(localStorage.getItem("nk_favorites") || "[]")),
       adminUnsub: null,
-      editingUsername: null
+      phrasesUnsub: null,
+      editingUsername: null,
+      editingPhraseId: null
     };
 
     // DOM refs
@@ -319,6 +443,35 @@
       }
     }
 
+    // Live sync custom phrases from Firestore for all users
+    function startPhrasesSync() {
+      if (state.phrasesUnsub) return;
+      state.phrasesUnsub = onSnapshot(
+        collection(db, "phrases"),
+        (snapshot) => {
+          const list = [];
+          snapshot.forEach((d) => {
+            list.push({ id: d.id, ...d.data(), fromFirestore: true });
+          });
+          list.sort((a, b) => {
+            const ta = a.createdAt?.toMillis ? a.createdAt.toMillis() : 0;
+            const tb = b.createdAt?.toMillis ? b.createdAt.toMillis() : 0;
+            return tb - ta;
+          });
+          state.customPhrases = list;
+          if (state.activeTab !== "Admin") {
+            renderCurrentTab();
+          }
+          if (state.user && state.user.role === "admin") {
+            renderAdminPhrases();
+          }
+        },
+        (err) => {
+          console.error("Phrases sync error:", err);
+        }
+      );
+    }
+
     async function restoreSession() {
       const saved = localStorage.getItem("nk_session");
       if (!saved) {
@@ -360,7 +513,7 @@
 
         statusTitle.textContent = `Halo, ${state.user.displayName || state.user.username}!`;
         statusSub.textContent = hasPremiumAccess()
-          ? "Akses penuh ke seluruh kategori Survival, Kansai-ben & Gaul."
+          ? "Akses penuh ke seluruh kategori Survival, Rumah Sakit, Kerja & Shift, Kansai-ben & Gaul."
           : "Akun Free aktif. Upgrade ke Premium untuk membuka semua kategori.";
 
         rolePill.textContent = state.user.role.toUpperCase();
@@ -375,6 +528,7 @@
         if (state.user.role === "admin") {
           adminTabBtn.classList.remove("hidden");
           startAdminSync();
+          renderAdminPhrases();
         } else {
           adminTabBtn.classList.add("hidden");
           stopAdminSync();
@@ -408,24 +562,45 @@
 
     async function loadTabPhrases(tab) {
       if (tab === "Gratis") {
-        return await fetchCategory("gratis");
+        const base = await fetchCategory("gratis");
+        const customFree = state.customPhrases.filter((p) => p.isFree);
+        return [...customFree, ...base];
       }
       if (tab === "Survival") {
         const keys = ["konbini", "restoran", "sampah", "kerja", "klinik", "apartemen"];
         const targetKeys = state.activeCategory === "all" ? keys : [state.activeCategory];
         const results = await Promise.all(targetKeys.map(fetchCategory));
-        return results.flat();
+        const custom = state.customPhrases.filter((p) => {
+          const k = CATEGORY_TO_KEY[p.category];
+          return targetKeys.includes(k);
+        });
+        return [...custom, ...results.flat()];
+      }
+      if (tab === "Rumah Sakit") {
+        const base = await fetchCategory("rumah_sakit");
+        const custom = state.customPhrases.filter((p) => p.category === "Rumah Sakit");
+        return [...custom, ...base];
+      }
+      if (tab === "Kerja & Shift") {
+        const base = await fetchCategory("kerja_shift");
+        const custom = state.customPhrases.filter((p) => p.category === "Kerja & Shift");
+        return [...custom, ...base];
       }
       if (tab === "Dialek") {
         const keys = ["kansai_ben", "gaul"];
         const targetKeys = state.activeCategory === "all" ? keys : [state.activeCategory];
         const results = await Promise.all(targetKeys.map(fetchCategory));
-        return results.flat();
+        const custom = state.customPhrases.filter((p) => {
+          const k = CATEGORY_TO_KEY[p.category];
+          return targetKeys.includes(k);
+        });
+        return [...custom, ...results.flat()];
       }
       if (tab === "Favorit") {
         const allKeys = Object.keys(CATEGORY_FILES);
         const results = await Promise.all(allKeys.map(fetchCategory));
-        return results.flat().filter((item) => state.favorites.has(item.id));
+        const combined = [...state.customPhrases, ...results.flat()];
+        return combined.filter((item) => state.favorites.has(item.id));
       }
       return [];
     }
@@ -504,11 +679,11 @@
         if (q) {
           items = items.filter(
             (i) =>
-              i.jp.toLowerCase().includes(q) ||
-              i.romaji.toLowerCase().includes(q) ||
-              i.id_mean.toLowerCase().includes(q) ||
-              i.context.toLowerCase().includes(q) ||
-              i.category.toLowerCase().includes(q)
+              (i.jp || "").toLowerCase().includes(q) ||
+              (i.romaji || "").toLowerCase().includes(q) ||
+              (i.id_mean || "").toLowerCase().includes(q) ||
+              (i.context || "").toLowerCase().includes(q) ||
+              (i.category || "").toLowerCase().includes(q)
           );
         }
 
@@ -549,7 +724,7 @@
             return `
             <article class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm hover:border-slate-300 transition">
               <div class="flex items-center justify-between gap-2 mb-2">
-                <div class="flex items-center gap-1.5">
+                <div class="flex items-center gap-1.5 flex-wrap">
                   <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-700">${escapeHtml(item.category)}</span>
                   <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${item.isFree ? "bg-emerald-50 text-emerald-700" : "bg-indigo-50 text-indigo-700"}">
                     ${item.isFree ? "GRATIS" : "PREMIUM"}
@@ -563,9 +738,11 @@
               <p class="font-jp text-xl font-bold text-slate-900 leading-snug">${escapeHtml(item.jp)}</p>
               <p class="text-xs font-bold text-rose-600 mt-1">${escapeHtml(item.romaji)}</p>
               <p class="text-sm font-bold text-slate-800 mt-1.5">${escapeHtml(item.id_mean)}</p>
-              <p class="text-xs text-slate-600 mt-2 bg-slate-50 border border-slate-100 rounded-xl px-3 py-2 leading-relaxed">
-                💡 ${escapeHtml(item.context)}
-              </p>
+              ${
+                item.context
+                  ? `<p class="text-xs text-slate-600 mt-2 bg-slate-50 border border-slate-100 rounded-xl px-3 py-2 leading-relaxed">💡 ${escapeHtml(item.context)}</p>`
+                  : ""
+              }
 
               <div class="flex items-center gap-2 mt-3">
                 <button type="button" data-speak="${escapeHtml(item.jp)}" class="speak-btn flex-1 py-2 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 active:scale-[0.98] text-white text-xs font-bold transition">
@@ -624,6 +801,27 @@
       renderCurrentTab();
     }
 
+    function switchAdminSubTab(sub) {
+      state.adminSubTab = sub;
+      const accBtn = document.getElementById("adm-subtab-accounts");
+      const phrBtn = document.getElementById("adm-subtab-phrases");
+      const accPanel = document.getElementById("admin-accounts-panel");
+      const phrPanel = document.getElementById("admin-phrases-panel");
+
+      if (sub === "phrases") {
+        accPanel.classList.add("hidden");
+        phrPanel.classList.remove("hidden");
+        accBtn.className = "py-2 px-3 rounded-xl text-xs font-extrabold text-slate-600 hover:bg-slate-100 transition";
+        phrBtn.className = "py-2 px-3 rounded-xl text-xs font-extrabold bg-slate-900 text-white shadow-sm transition";
+        renderAdminPhrases();
+      } else {
+        phrPanel.classList.add("hidden");
+        accPanel.classList.remove("hidden");
+        phrBtn.className = "py-2 px-3 rounded-xl text-xs font-extrabold text-slate-600 hover:bg-slate-100 transition";
+        accBtn.className = "py-2 px-3 rounded-xl text-xs font-extrabold bg-slate-900 text-white shadow-sm transition";
+      }
+    }
+
     function openLoginModal() {
       loginError.classList.add("hidden");
       loginModal.classList.remove("hidden");
@@ -636,7 +834,7 @@
       loginModal.classList.remove("flex");
     }
 
-    // Admin live sync
+    // Admin Accounts live sync
     function startAdminSync() {
       if (state.adminUnsub) return;
       state.adminUnsub = onSnapshot(collection(db, "accounts"), (snapshot) => {
@@ -679,7 +877,7 @@
               <p class="text-xs text-slate-600 mt-0.5">${escapeHtml(acc.displayName || "-")} • Pass: <code class="bg-white px-1.5 py-0.5 rounded border border-slate-200">${escapeHtml(acc.password)}</code></p>
               ${acc.note ? `<p class="text-[11px] text-slate-500 mt-0.5">${escapeHtml(acc.note)}</p>` : ""}
             </div>
-            <div class="flex items-center gap-1.5 shrink-0">
+            <div class="flex items-center gap-1.5 flex-wrap shrink-0">
               <button type="button" data-edit="${escapeHtml(acc.username)}" class="adm-edit-btn px-2.5 py-1.5 rounded-lg text-xs font-bold bg-white border border-slate-200 hover:bg-slate-100">Edit</button>
               <button type="button" data-toggle="${escapeHtml(acc.username)}" data-active="${acc.isActive}" class="adm-toggle-btn px-2.5 py-1.5 rounded-lg text-xs font-bold ${
                 acc.isActive ? "bg-amber-100 text-amber-800" : "bg-emerald-100 text-emerald-800"
@@ -731,6 +929,68 @@
       );
     }
 
+    function renderAdminPhrases() {
+      const countEl = document.getElementById("phr-count");
+      const container = document.getElementById("admin-phrases-list");
+      if (!countEl || !container) return;
+
+      countEl.textContent = state.customPhrases.length;
+      if (state.customPhrases.length === 0) {
+        container.innerHTML = `<p class="text-xs text-slate-500 py-4 text-center">Belum ada kalimat yang ditambahkan lewat panel Admin.</p>`;
+        return;
+      }
+
+      container.innerHTML = state.customPhrases
+        .map(
+          (p) => `
+          <div class="border border-slate-200 rounded-xl p-3 flex flex-col sm:flex-row sm:items-start justify-between gap-2.5 bg-slate-50/60">
+            <div class="min-w-0 space-y-1">
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-200 text-slate-700">${escapeHtml(p.category)}</span>
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold ${
+                  p.isFree ? "bg-emerald-100 text-emerald-800" : "bg-indigo-100 text-indigo-800"
+                }">${p.isFree ? "GRATIS" : "PREMIUM"}</span>
+              </div>
+              <p class="font-jp text-base font-bold text-slate-900">${escapeHtml(p.jp)}</p>
+              <p class="text-xs font-semibold text-rose-600">${escapeHtml(p.romaji)}</p>
+              <p class="text-xs font-bold text-slate-800">${escapeHtml(p.id_mean)}</p>
+              ${p.context ? `<p class="text-[11px] text-slate-500">💡 ${escapeHtml(p.context)}</p>` : ""}
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" data-edit-phr="${escapeHtml(p.id)}" class="phr-edit-btn px-2.5 py-1.5 rounded-lg text-xs font-bold bg-white border border-slate-200 hover:bg-slate-100">Edit</button>
+              <button type="button" data-del-phr="${escapeHtml(p.id)}" class="phr-del-btn px-2.5 py-1.5 rounded-lg text-xs font-bold bg-rose-100 text-rose-700 hover:bg-rose-200">Hapus</button>
+            </div>
+          </div>`
+        )
+        .join("");
+
+      container.querySelectorAll(".phr-edit-btn").forEach((btn) =>
+        btn.addEventListener("click", () => {
+          const item = state.customPhrases.find((x) => x.id === btn.dataset.editPhr);
+          if (!item) return;
+          state.editingPhraseId = item.id;
+          document.getElementById("phr-category").value = item.category;
+          document.getElementById("phr-access").value = String(!!item.isFree);
+          document.getElementById("phr-jp").value = item.jp;
+          document.getElementById("phr-romaji").value = item.romaji;
+          document.getElementById("phr-mean").value = item.id_mean;
+          document.getElementById("phr-context").value = item.context || "";
+          document.getElementById("phr-form-title").textContent = "Edit Kalimat";
+          document.getElementById("phr-submit-btn").textContent = "Update Kalimat";
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        })
+      );
+
+      container.querySelectorAll(".phr-del-btn").forEach((btn) =>
+        btn.addEventListener("click", async () => {
+          const id = btn.dataset.delPhr;
+          if (!confirm("Hapus kalimat ini dari Firestore?")) return;
+          await deleteDoc(doc(db, "phrases", id));
+          showToast("Kalimat berhasil dihapus.");
+        })
+      );
+    }
+
     function resetAdminForm() {
       state.editingUsername = null;
       document.getElementById("admin-account-form").reset();
@@ -739,10 +999,20 @@
       document.getElementById("adm-submit-btn").textContent = "Simpan Akun";
     }
 
+    function resetPhraseForm() {
+      state.editingPhraseId = null;
+      document.getElementById("admin-phrase-form").reset();
+      document.getElementById("phr-form-title").textContent = "Tambah Kalimat Baru";
+      document.getElementById("phr-submit-btn").textContent = "Simpan Kalimat";
+    }
+
     // Event Listeners
     document.querySelectorAll(".tab-btn").forEach((btn) =>
       btn.addEventListener("click", () => switchTab(btn.dataset.tab))
     );
+
+    document.getElementById("adm-subtab-accounts").addEventListener("click", () => switchAdminSubTab("accounts"));
+    document.getElementById("adm-subtab-phrases").addEventListener("click", () => switchAdminSubTab("phrases"));
 
     searchInput.addEventListener("input", (e) => {
       state.search = e.target.value;
@@ -841,9 +1111,59 @@
       }
     });
 
+    document.getElementById("phr-reset-form").addEventListener("click", resetPhraseForm);
+    document.getElementById("admin-phrase-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const category = document.getElementById("phr-category").value;
+      const tab = CATEGORY_TO_TAB[category] || "Survival";
+      const isFree = document.getElementById("phr-access").value === "true";
+      const jp = document.getElementById("phr-jp").value.trim();
+      const romaji = document.getElementById("phr-romaji").value.trim();
+      const id_mean = document.getElementById("phr-mean").value.trim();
+      const context = document.getElementById("phr-context").value.trim();
+
+      const btn = document.getElementById("phr-submit-btn");
+      btn.disabled = true;
+
+      try {
+        if (state.editingPhraseId) {
+          await updateDoc(doc(db, "phrases", state.editingPhraseId), {
+            category,
+            tab,
+            isFree,
+            jp,
+            romaji,
+            id_mean,
+            context,
+            updatedAt: serverTimestamp()
+          });
+          showToast("Kalimat berhasil diperbarui!");
+        } else {
+          await addDoc(collection(db, "phrases"), {
+            category,
+            tab,
+            isFree,
+            jp,
+            romaji,
+            id_mean,
+            context,
+            createdAt: serverTimestamp(),
+            updatedAt: serverTimestamp()
+          });
+          showToast("Kalimat baru ditambahkan secara live!");
+        }
+        resetPhraseForm();
+      } catch (err) {
+        showToast("Gagal menyimpan kalimat: " + err.message);
+      } finally {
+        btn.disabled = false;
+      }
+    });
+
     // Init
     (async () => {
       renderCurrentTab();
+      startPhrasesSync();
       await seedPrimaryAdmin();
       await restoreSession();
     })();
