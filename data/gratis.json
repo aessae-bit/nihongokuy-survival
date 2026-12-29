@@ -1,0 +1,102 @@
+[
+  {
+    "id": "gr_001",
+    "category": "Konbini",
+    "tab": "Survival",
+    "jp": "袋は結構です",
+    "romaji": "Fukuro wa kekkou desu",
+    "id_mean": "Tidak usah pakai kantong plastik.",
+    "context": "Jawab ini saat kasir tanya 'Fukuro wa irimasu ka?' dan kamu nggak perlu kantong.",
+    "isFree": true
+  },
+  {
+    "id": "gr_002",
+    "category": "Konbini",
+    "tab": "Survival",
+    "jp": "袋をお願いします",
+    "romaji": "Fukuro wo onegaishimasu",
+    "id_mean": "Tolong pakai kantong plastik.",
+    "context": "Gunakan kalau belanjaanmu banyak dan butuh kantong plastik berbayar (biasanya ¥3–¥5).",
+    "isFree": true
+  },
+  {
+    "id": "gr_003",
+    "category": "Konbini",
+    "tab": "Survival",
+    "jp": "温めてください",
+    "romaji": "Atatamete kudasai",
+    "id_mean": "Tolong hangatkan.",
+    "context": "Ucapkan saat beli bento atau onigiri dan kasir tanya 'Atatamemasu ka?'",
+    "isFree": true
+  },
+  {
+    "id": "gr_004",
+    "category": "Konbini",
+    "tab": "Survival",
+    "jp": "お箸をください",
+    "romaji": "Ohashi wo kudasai",
+    "id_mean": "Minta sumpit ya.",
+    "context": "Saat kasir lupa ngasih sumpit untuk bento/mi instan.",
+    "isFree": true
+  },
+  {
+    "id": "gr_005",
+    "category": "Konbini",
+    "tab": "Survival",
+    "jp": "ICカードで払います",
+    "romaji": "Ai-shii kaado de haraimasu",
+    "id_mean": "Bayar pakai kartu IC (Suica/Pasmo/ICOCA).",
+    "context": "Tunjukkan kartu IC kamu sambil bilang kalimat ini sebelum tap di mesin.",
+    "isFree": true
+  },
+  {
+    "id": "gr_006",
+    "category": "Restoran",
+    "tab": "Survival",
+    "jp": "一人です",
+    "romaji": "Hitori desu",
+    "id_mean": "Saya sendiri (1 orang).",
+    "context": "Ucapkan saat masuk restoran dan pelayan tanya 'Nanmei-sama desu ka?'",
+    "isFree": true
+  },
+  {
+    "id": "gr_007",
+    "category": "Restoran",
+    "tab": "Survival",
+    "jp": "これをお願いします",
+    "romaji": "Kore wo onegaishimasu",
+    "id_mean": "Saya pesan yang ini.",
+    "context": "Kalimat penyelamat paling ampuh: tinggal tunjuk foto di menu lalu ucapkan ini.",
+    "isFree": true
+  },
+  {
+    "id": "gr_008",
+    "category": "Restoran",
+    "tab": "Survival",
+    "jp": "お水をお願いします",
+    "romaji": "Omizu wo onegaishimasu",
+    "id_mean": "Tolong minta air putih.",
+    "context": "Air putih di restoran Jepang hampir selalu gratis (ohiya).",
+    "isFree": true
+  },
+  {
+    "id": "gr_009",
+    "category": "Restoran",
+    "tab": "Survival",
+    "jp": "豚肉は食べられません",
+    "romaji": "Butaniku wa taberaremasen",
+    "id_mean": "Saya tidak bisa makan daging babi.",
+    "context": "Penting untuk muslim/pantang babi. Bisa lanjut tanya 'Kore ni butaniku ga haitte imasu ka?'",
+    "isFree": true
+  },
+  {
+    "id": "gr_010",
+    "category": "Restoran",
+    "tab": "Survival",
+    "jp": "お会計をお願いします",
+    "romaji": "Okaikei wo onegaishimasu",
+    "id_mean": "Tolong bill / mau bayar.",
+    "context": "Ucapkan saat selesai makan dan mau membayar ke kasir.",
+    "isFree": true
+  }
+]

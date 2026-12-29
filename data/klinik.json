@@ -1,0 +1,32 @@
+[
+  {
+    "id": "kl_001",
+    "category": "Klinik",
+    "tab": "Survival",
+    "jp": "熱があります",
+    "romaji": "Netsu ga arimasu",
+    "id_mean": "Saya demam.",
+    "context": "Sampaikan gejala utama ini di resepsionis klinik atau ruang periksa dokter.",
+    "isFree": false
+  },
+  {
+    "id": "kl_002",
+    "category": "Klinik",
+    "tab": "Survival",
+    "jp": "健康保険証を持っています",
+    "romaji": "Kenkou hokenshou wo motte imasu",
+    "id_mean": "Saya membawa kartu asuransi kesehatan.",
+    "context": "Tunjukkan kartu hoken atau MyNumber agar biaya berobat hanya bayar 30%.",
+    "isFree": false
+  },
+  {
+    "id": "kl_003",
+    "category": "Klinik",
+    "tab": "Survival",
+    "jp": "薬のアレルギーはありません",
+    "romaji": "Kusuri no arerugii wa arimasen",
+    "id_mean": "Saya tidak punya alergi obat.",
+    "context": "Sering ditanyakan saat mengisi formulir pasien baru (monshinhyou).",
+    "isFree": false
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "kn_001",
+    "category": "Kansai-ben",
+    "tab": "Dialek",
+    "jp": "めっちゃ美味しい！",
+    "romaji": "Meccha oishii!",
+    "id_mean": "Enak banget!",
+    "context": "'Meccha' adalah bahasa Kansai untuk 'sangat/banget' (padanan 'totemo' atau 'sugoku').",
+    "isFree": false
+  },
+  {
+    "id": "kn_002",
+    "category": "Kansai-ben",
+    "tab": "Dialek",
+    "jp": "なんでやねん！",
+    "romaji": "Nande yanen!",
+    "id_mean": "Kok gitu sih?! / Apaan sih?!",
+    "context": "Ekspresi khas Osaka buat merespons candaan teman (tsukkomi).",
+    "isFree": false
+  },
+  {
+    "id": "kn_003",
+    "category": "Kansai-ben",
+    "tab": "Dialek",
+    "jp": "おおきに！",
+    "romaji": "Ookini!",
+    "id_mean": "Terima kasih!",
+    "context": "Sering diucapkan pedagang di Osaka atau Kyoto sebagai pengganti 'Arigatou gozaimasu'.",
+    "isFree": false
+  }
+]

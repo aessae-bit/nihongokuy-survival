@@ -1,0 +1,32 @@
+[
+  {
+    "id": "kr_001",
+    "category": "Kerja",
+    "tab": "Survival",
+    "jp": "お疲れ様です",
+    "romaji": "Otsukaresama desu",
+    "id_mean": "Terima kasih atas kerja kerasnya.",
+    "context": "Sapaan wajib saat bertemu rekan kerja, saat istirahat, maupun saat pulang kerja.",
+    "isFree": false
+  },
+  {
+    "id": "kr_002",
+    "category": "Kerja",
+    "tab": "Survival",
+    "jp": "もう一度教えていただけますか？",
+    "romaji": "Mou ichido oshiete itadakemasu ka?",
+    "id_mean": "Bisa tolong ajarkan sekali lagi?",
+    "context": "Gunakan bentuk sopan ini kalau instruksi dari atasan atau senpai belum jelas.",
+    "isFree": false
+  },
+  {
+    "id": "kr_003",
+    "category": "Kerja",
+    "tab": "Survival",
+    "jp": "お先に失礼します",
+    "romaji": "Osaki ni shitsurei shimasu",
+    "id_mean": "Saya permisi pulang duluan ya.",
+    "context": "Ucapkan sebelum keluar dari tempat kerja ketika rekan lain masih bekerja.",
+    "isFree": false
+  }
+]

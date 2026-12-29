@@ -1,0 +1,32 @@
+[
+  {
+    "id": "gl_001",
+    "category": "Gaul",
+    "tab": "Gaul",
+    "jp": "マジで？",
+    "romaji": "Maji de?",
+    "id_mean": "Seriusan? / Beneran?",
+    "context": "Dipakai ke teman sebaya atau yang sudah akrab, hindari dipakai ke atasan.",
+    "isFree": false
+  },
+  {
+    "id": "gl_002",
+    "category": "Gaul",
+    "tab": "Gaul",
+    "jp": "ヤバい、最高！",
+    "romaji": "Yabai, saikou!",
+    "id_mean": "Gila, keren/enak banget!",
+    "context": "'Yabai' bisa berarti gawat atau luar biasa keren, tergantung nada bicaranya.",
+    "isFree": false
+  },
+  {
+    "id": "gl_003",
+    "category": "Gaul",
+    "tab": "Gaul",
+    "jp": "りょ！",
+    "romaji": "Ryo!",
+    "id_mean": "Siap! / Oke! (singkatan dari Ryoukai)",
+    "context": "Bahasa chat anak muda di LINE/WhatsApp untuk membalas cepat.",
+    "isFree": false
+  }
+]

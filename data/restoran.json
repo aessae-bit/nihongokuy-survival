@@ -1,0 +1,32 @@
+[
+  {
+    "id": "rs_001",
+    "category": "Restoran",
+    "tab": "Survival",
+    "jp": "別々で払えますか？",
+    "romaji": "Betsubetsu de haraemasu ka?",
+    "id_mean": "Bisa bayar terpisah (split bill)?",
+    "context": "Tanyakan saat makan bareng teman dan ingin bayar masing-masing.",
+    "isFree": false
+  },
+  {
+    "id": "rs_002",
+    "category": "Restoran",
+    "tab": "Survival",
+    "jp": "持ち帰りできますか？",
+    "romaji": "Mochikaeri dekimasu ka?",
+    "id_mean": "Bisa dibungkus (take away)?",
+    "context": "Gunakan kalau ingin pesan makanan untuk dibawa pulang.",
+    "isFree": false
+  },
+  {
+    "id": "rs_003",
+    "category": "Restoran",
+    "tab": "Survival",
+    "jp": "英語のメニューはありますか？",
+    "romaji": "Eigo no menyuu wa arimasu ka?",
+    "id_mean": "Apakah ada menu bahasa Inggris?",
+    "context": "Berguna saat menu hanya bertuliskan kanji tanpa gambar.",
+    "isFree": false
+  }
+]

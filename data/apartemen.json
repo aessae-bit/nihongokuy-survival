@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ap_001",
+    "category": "Apartemen",
+    "tab": "Survival",
+    "jp": "お湯が出ません",
+    "romaji": "Oyu ga demasen",
+    "id_mean": "Air panasnya tidak keluar.",
+    "context": "Kalimat penting untuk lapor ke pengelola apartemen (kanri gaisha) saat water heater bermasalah.",
+    "isFree": false
+  },
+  {
+    "id": "ap_002",
+    "category": "Apartemen",
+    "tab": "Survival",
+    "jp": "エアコンが動かないです",
+    "romaji": "Eakon ga ugokanai desu",
+    "id_mean": "AC-nya tidak menyala/berfungsi.",
+    "context": "Laporkan ke kanri gaisha sambil foto kode error yang muncul di layar AC.",
+    "isFree": false
+  },
+  {
+    "id": "ap_003",
+    "category": "Apartemen",
+    "tab": "Survival",
+    "jp": "これからよろしくお願いします",
+    "romaji": "Korekara yoroshiku onegaishimasu",
+    "id_mean": "Mohon kerja samanya ke depan.",
+    "context": "Ucapkan saat menyapa tetangga sebelah kamar ketika baru pindah apartemen.",
+    "isFree": false
+  }
+]

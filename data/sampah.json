@@ -1,0 +1,32 @@
+[
+  {
+    "id": "sm_001",
+    "category": "Sampah",
+    "tab": "Survival",
+    "jp": "燃えるゴミの日です",
+    "romaji": "Moeru gomi no hi desu",
+    "id_mean": "Hari ini jadwal buang sampah yang bisa dibakar.",
+    "context": "Biasanya mencakup sisa makanan, kertas, dan plastik tipis (tergantung aturan kota/ku masing-masing).",
+    "isFree": false
+  },
+  {
+    "id": "sm_002",
+    "category": "Sampah",
+    "tab": "Survival",
+    "jp": "ゴミ出しのルールを教えてください",
+    "romaji": "Gomidashi no ruuru wo oshiete kudasai",
+    "id_mean": "Tolong beri tahu aturan buang sampahnya.",
+    "context": "Tanyakan ke pemilik apartemen atau tetangga saat baru pindah agar tidak kena teguran.",
+    "isFree": false
+  },
+  {
+    "id": "sm_003",
+    "category": "Sampah",
+    "tab": "Survival",
+    "jp": "ペットボトルのラベルは剥がしますか？",
+    "romaji": "Petto botoru no raberu wa hagashimasu ka?",
+    "id_mean": "Apakah label botol plastik harus dilepas?",
+    "context": "Di hampir semua daerah Jepang, tutup dan label botol plastik harus dilepas dan dipisah.",
+    "isFree": false
+  }
+]

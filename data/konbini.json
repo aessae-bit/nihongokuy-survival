@@ -1,0 +1,32 @@
+[
+  {
+    "id": "kb_001",
+    "category": "Konbini",
+    "tab": "Survival",
+    "jp": "レシートは結構です",
+    "romaji": "Reshiito wa kekkou desu",
+    "id_mean": "Tidak usah pakai struk.",
+    "context": "Saat tidak butuh struk belanja, atau kasir menawari struk.",
+    "isFree": false
+  },
+  {
+    "id": "kb_002",
+    "category": "Konbini",
+    "tab": "Survival",
+    "jp": "スプーンを付けてください",
+    "romaji": "Supuun wo tsukete kudasai",
+    "id_mean": "Tolong sertakan sendok.",
+    "context": "Saat beli puding, yoghurt, nasi kari, atau es krim cup.",
+    "isFree": false
+  },
+  {
+    "id": "kb_003",
+    "category": "Konbini",
+    "tab": "Survival",
+    "jp": "Suicaに千円チャージしたいです",
+    "romaji": "Suica ni sen-en chaaji shitai desu",
+    "id_mean": "Saya mau isi saldo Suica 1.000 yen.",
+    "context": "Bilang ke kasir sambil letakkan kartu Suica dan uang tunai di nampan.",
+    "isFree": false
+  }
+]

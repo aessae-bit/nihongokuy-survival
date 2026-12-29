@@ -1,0 +1,117 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// This security rules file assumes the following data structures:
+//
+// Collection: accounts
+// Document ID: {accountId} (lowercase username, 1-64 chars)
+// Fields:
+//   - username: string (required, immutable, matches accountId, lowercase, 1-64 chars)
+//   - password: string (required, 1-256 chars)
+//   - role: string (required, enum: ['admin', 'premium', 'free'])
+//   - displayName: string (required, 0-100 chars)
+//   - isActive: bool (required)
+//   - createdAt: timestamp (required, immutable on update)
+//   - note: string (required, 0-1000 chars)
+//
+// Note: This app uses custom username/password authentication stored
+// directly in Firestore (without Firebase Auth).
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    // Validate that the document contains all required fields
+    function hasRequiredFields(fields) {
+      return request.resource.data.keys().hasAll(fields);
+    }
+
+    // Validate that the document contains only the allowed fields
+    function hasOnlyAllowedFields(fields) {
+      return request.resource.data.keys().hasOnly(fields);
+    }
+
+    // Validate string type and length bounds
+    function validStringLength(field, minLen, maxLen) {
+      return request.resource.data[field] is string &&
+             request.resource.data[field].size() >= minLen &&
+             request.resource.data[field].size() <= maxLen;
+    }
+
+    // Validate that immutable fields have not changed on update
+    function areImmutableFieldsUnchanged(fields) {
+      return !request.resource.data.diff(resource.data).affectedKeys().hasAny(fields);
+    }
+
+    // ===============================================================
+    // Domain Validators
+    // ===============================================================
+
+    function isValidAccount(accountId) {
+      let data = request.resource.data;
+      let allowedFields = [
+        'username',
+        'password',
+        'role',
+        'displayName',
+        'isActive',
+        'createdAt',
+        'note'
+      ];
+
+      return hasOnlyAllowedFields(allowedFields) &&
+             hasRequiredFields(allowedFields) &&
+             // Document ID and username must be lowercase and match
+             accountId is string &&
+             accountId.size() >= 1 &&
+             accountId.size() <= 64 &&
+             accountId == accountId.lower() &&
+             data.username is string &&
+             data.username == accountId &&
+             // Password must be a non-empty string with bounded length
+             validStringLength('password', 1, 256) &&
+             // Role must be one of the allowed enum values
+             data.role is string &&
+             data.role in ['admin', 'premium', 'free'] &&
+             // Display name and note must be strings with DoS length bounds
+             validStringLength('displayName', 0, 100) &&
+             validStringLength('note', 0, 1000) &&
+             // Status and timestamp types
+             data.isActive is bool &&
+             data.createdAt is timestamp;
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    match /accounts/{accountId} {
+      // Login validation reads a specific account (get); Admin panel lists all accounts (list)
+      allow get, list: if true;
+
+      // Seed initial 'saii' admin account or create new accounts from Admin panel
+      allow create: if isValidAccount(accountId) &&
+                       (accountId != 'saii' || (request.resource.data.role == 'admin' && request.resource.data.isActive == true));
+
+      // Update existing accounts from Admin panel while preserving immutable fields
+      allow update: if isValidAccount(accountId) &&
+                       areImmutableFieldsUnchanged(['username', 'createdAt']);
+
+      // Protect primary 'saii' admin account from deletion
+      allow delete: if accountId != 'saii';
+    }
+
+    // Default deny all other collections
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

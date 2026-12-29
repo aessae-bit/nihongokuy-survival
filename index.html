@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="description" content="Nihongo Kuy — Survival Japanese: frasa bahasa Jepang praktis untuk Konbini, Restoran, Kerja, Klinik, Apartemen, Kansai-ben & Gaul." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="/manifest.json" />
+  <title>Nihongo Kuy — Survival Japanese</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@500;700&display=swap');
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .font-jp {
+      font-family: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+
+  <!-- TOP HEADER -->
+  <header class="sticky top-0 z-30 bg-slate-900 text-white shadow-md">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-rose-500 flex items-center justify-center font-jp font-bold text-lg shrink-0 shadow-sm">
+          日
+        </div>
+        <div class="min-w-0">
+          <h1 class="font-extrabold text-base leading-tight tracking-tight truncate">Nihongo Kuy</h1>
+          <p class="text-[11px] text-slate-300 font-medium truncate">Survival Japanese • Hemat Kuota</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <span id="user-badge" class="hidden sm:inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold bg-slate-800 text-slate-200 border border-slate-700">
+          Tamu (Gratis)
+        </span>
+        <button id="auth-open-btn" type="button" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-rose-500 hover:bg-rose-600 active:scale-95 transition text-white shadow-sm">
+          Masuk
+        </button>
+        <button id="logout-btn" type="button" class="hidden px-3 py-1.5 rounded-full text-xs font-bold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">
+          Keluar
+        </button>
+      </div>
+    </div>
+
+    <!-- NAVIGATION TABS -->
+    <nav class="max-w-3xl mx-auto px-4 pb-2.5 flex items-center gap-2 overflow-x-auto no-scrollbar">
+      <button data-tab="Gratis" class="tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-white text-slate-900 shadow-sm">
+        ✨ Gratis (10)
+      </button>
+      <button data-tab="Survival" class="tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-slate-800 text-slate-300 hover:text-white">
+        🧭 Survival
+      </button>
+      <button data-tab="Dialek" class="tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-slate-800 text-slate-300 hover:text-white">
+        🗣️ Kansai &amp; Gaul
+      </button>
+      <button data-tab="Favorit" class="tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-slate-800 text-slate-300 hover:text-white">
+        ⭐ Favorit
+      </button>
+      <button id="admin-tab-btn" data-tab="Admin" class="hidden tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-amber-500/20 text-amber-300 border border-amber-500/40 hover:bg-amber-500/30">
+        🛡️ Admin Akun
+      </button>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-1 max-w-3xl w-full mx-auto px-4 py-4 space-y-4">
+
+    <!-- ACCOUNT STATUS BANNER (MOBILE) -->
+    <div id="status-banner" class="flex items-center justify-between gap-3 bg-white border border-slate-200 rounded-2xl px-4 py-2.5 shadow-sm">
+      <div class="min-w-0">
+        <p id="status-title" class="text-xs font-bold text-slate-800 truncate">Mode Tamu (10 Kalimat Gratis)</p>
+        <p id="status-sub" class="text-[11px] text-slate-500 truncate">Login akun Premium untuk membuka semua kategori survival.</p>
+      </div>
+      <span id="role-pill" class="px-2.5 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-slate-100 text-slate-600 shrink-0">
+        FREE
+      </span>
+    </div>
+
+    <!-- PHRASE VIEW -->
+    <section id="phrases-section" class="space-y-3">
+      <!-- SEARCH & CATEGORY FILTER -->
+      <div class="space-y-2.5">
+        <div class="relative">
+          <input id="search-input" type="search" placeholder="Cari kalimat Jepang, romaji, atau arti..."
+            class="w-full pl-10 pr-4 py-2.5 text-sm bg-white border border-slate-200 rounded-2xl shadow-sm focus:outline-none focus:ring-2 focus:ring-rose-500 focus:border-transparent" />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+          </svg>
+        </div>
+
+        <div id="category-pills" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-0.5"></div>
+      </div>
+
+      <!-- LOADING / EMPTY / LIST -->
+      <div id="phrases-loading" class="hidden py-10 text-center text-sm text-slate-500 font-medium">
+        Memuat data kalimat...
+      </div>
+
+      <div id="phrases-list" class="grid grid-cols-1 gap-3"></div>
+    </section>
+
+    <!-- ADMIN PANEL SECTION -->
+    <section id="admin-section" class="hidden space-y-4">
+      <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm space-y-3">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="text-sm font-extrabold text-slate-900">Tambah / Edit Akun</h2>
+            <p class="text-xs text-slate-500">Perubahan langsung tersimpan real-time ke Cloud Firestore.</p>
+          </div>
+          <button id="admin-reset-form" type="button" class="text-xs font-bold text-slate-500 hover:text-slate-800">Reset</button>
+        </div>
+
+        <form id="admin-account-form" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-[11px] font-bold text-slate-600 mb-1">Username (lowercase)</label>
+            <input id="adm-username" type="text" required placeholder="contoh: budi01"
+              class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500" />
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold text-slate-600 mb-1">Password</label>
+            <input id="adm-password" type="text" required placeholder="minimal 1 karakter"
+              class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500" />
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold text-slate-600 mb-1">Nama Tampilan</label>
+            <input id="adm-display" type="text" placeholder="contoh: Budi Santoso"
+              class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500" />
+          </div>
+          <div>
+            <label class="block text-[11px] font-bold text-slate-600 mb-1">Role Akses</label>
+            <select id="adm-role" class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl bg-white focus:outline-none focus:ring-2 focus:ring-rose-500">
+              <option value="premium">premium (Akses Semua)</option>
+              <option value="free">free (Hanya Gratis)</option>
+              <option value="admin">admin (Full + Kelola Akun)</option>
+            </select>
+          </div>
+          <div class="sm:col-span-2">
+            <label class="block text-[11px] font-bold text-slate-600 mb-1">Catatan</label>
+            <input id="adm-note" type="text" placeholder="contoh: Batch 1 / Telegram @budi"
+              class="w-full px-3 py-2 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500" />
+          </div>
+          <div class="sm:col-span-2 flex items-center justify-between pt-1">
+            <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 cursor-pointer">
+              <input id="adm-active" type="checkbox" checked class="w-4 h-4 accent-rose-500 rounded" />
+              Akun Aktif
+            </label>
+            <button type="submit" id="adm-submit-btn"
+              class="px-4 py-2 rounded-xl text-xs font-bold bg-slate-900 hover:bg-slate-800 text-white shadow-sm transition">
+              Simpan Akun
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 class="text-sm font-extrabold text-slate-900">Daftar Akun (<span id="adm-count">0</span>)</h2>
+          <span class="text-[11px] font-semibold text-emerald-600">● Live Sync</span>
+        </div>
+        <div id="admin-accounts-list" class="space-y-2.5"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- LOGIN MODAL -->
+  <div id="login-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+    <div class="bg-white w-full max-w-sm rounded-3xl p-6 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <div>
+          <h2 class="text-lg font-extrabold text-slate-900">Masuk Akun</h2>
+          <p class="text-xs text-slate-500">Gunakan username &amp; password terdaftar.</p>
+        </div>
+        <button id="auth-close-btn" type="button" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600 font-bold">✕</button>
+      </div>
+
+      <form id="login-form" class="space-y-3">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Username</label>
+          <input id="login-username" type="text" required autocomplete="username" placeholder="masukkan username"
+            class="w-full px-3.5 py-2.5 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Password</label>
+          <input id="login-password" type="password" required autocomplete="current-password" placeholder="masukkan password"
+            class="w-full px-3.5 py-2.5 text-sm border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-rose-500" />
+        </div>
+        <p id="login-error" class="hidden text-xs font-semibold text-rose-600 bg-rose-50 border border-rose-200 rounded-xl px-3 py-2"></p>
+        <button id="login-submit-btn" type="submit"
+          class="w-full py-2.5 rounded-xl text-sm font-bold bg-rose-500 hover:bg-rose-600 text-white shadow-sm transition">
+          Masuk Sekarang
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2 rounded-full bg-slate-900 text-white text-xs font-bold shadow-lg"></div>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+    import {
+      getFirestore,
+      collection,
+      doc,
+      getDoc,
+      setDoc,
+      updateDoc,
+      deleteDoc,
+      onSnapshot,
+      serverTimestamp
+    } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyBixOxxztMe3TgWXuv_4O8OTYJwhrQSBSE",
+      authDomain: "nihongokuy-town.firebaseapp.com",
+      databaseURL: "https://nihongokuy-town-default-rtdb.asia-southeast1.firebasedatabase.app",
+      projectId: "nihongokuy-town",
+      storageBucket: "nihongokuy-town.firebasestorage.app",
+      messagingSenderId: "1035998633495",
+      appId: "1:1035998633495:web:29b34b42f633a138f50652",
+      measurementId: "G-1QG6NEJ137"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    const CATEGORY_FILES = {
+      gratis: { file: "/data/gratis.json", label: "Gratis", tab: "Gratis", free: true },
+      konbini: { file: "/data/konbini.json", label: "Konbini", tab: "Survival", free: false },
+      restoran: { file: "/data/restoran.json", label: "Restoran", tab: "Survival", free: false },
+      sampah: { file: "/data/sampah.json", label: "Sampah", tab: "Survival", free: false },
+      kerja: { file: "/data/kerja.json", label: "Kerja", tab: "Survival", free: false },
+      klinik: { file: "/data/klinik.json", label: "Klinik", tab: "Survival", free: false },
+      apartemen: { file: "/data/apartemen.json", label: "Apartemen", tab: "Survival", free: false },
+      kansai_ben: { file: "/data/kansai_ben.json", label: "Kansai-ben", tab: "Dialek", free: false },
+      gaul: { file: "/data/gaul.json", label: "Gaul", tab: "Dialek", free: false }
+    };
+
+    const state = {
+      user: null, // { username, role, displayName, isActive }
+      activeTab: "Gratis",
+      activeCategory: "all",
+      search: "",
+      cache: {},
+      favorites: new Set(JSON.parse(localStorage.getItem("nk_favorites") || "[]")),
+      adminUnsub: null,
+      editingUsername: null
+    };
+
+    // DOM refs
+    const phrasesSection = document.getElementById("phrases-section");
+    const adminSection = document.getElementById("admin-section");
+    const phrasesList = document.getElementById("phrases-list");
+    const phrasesLoading = document.getElementById("phrases-loading");
+    const categoryPills = document.getElementById("category-pills");
+    const searchInput = document.getElementById("search-input");
+    const userBadge = document.getElementById("user-badge");
+    const authOpenBtn = document.getElementById("auth-open-btn");
+    const logoutBtn = document.getElementById("logout-btn");
+    const adminTabBtn = document.getElementById("admin-tab-btn");
+    const statusTitle = document.getElementById("status-title");
+    const statusSub = document.getElementById("status-sub");
+    const rolePill = document.getElementById("role-pill");
+    const loginModal = document.getElementById("login-modal");
+    const loginForm = document.getElementById("login-form");
+    const loginError = document.getElementById("login-error");
+    const toastEl = document.getElementById("toast");
+
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.remove("hidden");
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => toastEl.classList.add("hidden"), 2200);
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function hasPremiumAccess() {
+      return state.user && state.user.isActive && (state.user.role === "premium" || state.user.role === "admin");
+    }
+
+    // Seed primary admin account 'saii' if not exists
+    async function seedPrimaryAdmin() {
+      try {
+        const saiiRef = doc(db, "accounts", "saii");
+        const snap = await getDoc(saiiRef);
+        if (!snap.exists()) {
+          await setDoc(saiiRef, {
+            username: "saii",
+            password: "0880",
+            role: "admin",
+            displayName: "Admin Utama",
+            isActive: true,
+            createdAt: serverTimestamp(),
+            note: "Akun Admin Utama"
+          });
+        }
+      } catch (err) {
+        console.error("Seed admin error:", err);
+      }
+    }
+
+    async function restoreSession() {
+      const saved = localStorage.getItem("nk_session");
+      if (!saved) {
+        updateAuthUI();
+        return;
+      }
+      try {
+        const parsed = JSON.parse(saved);
+        const snap = await getDoc(doc(db, "accounts", parsed.username));
+        if (snap.exists()) {
+          const data = snap.data();
+          if (data.isActive && data.password === parsed.password) {
+            state.user = {
+              username: data.username,
+              password: data.password,
+              role: data.role,
+              displayName: data.displayName || data.username,
+              isActive: data.isActive
+            };
+          } else {
+            localStorage.removeItem("nk_session");
+          }
+        } else {
+          localStorage.removeItem("nk_session");
+        }
+      } catch (err) {
+        console.error("Restore session error:", err);
+      }
+      updateAuthUI();
+    }
+
+    function updateAuthUI() {
+      if (state.user) {
+        const label = `${state.user.displayName || state.user.username} (${state.user.role})`;
+        userBadge.textContent = label;
+        userBadge.classList.remove("hidden");
+        authOpenBtn.classList.add("hidden");
+        logoutBtn.classList.remove("hidden");
+
+        statusTitle.textContent = `Halo, ${state.user.displayName || state.user.username}!`;
+        statusSub.textContent = hasPremiumAccess()
+          ? "Akses penuh ke seluruh kategori Survival, Kansai-ben & Gaul."
+          : "Akun Free aktif. Upgrade ke Premium untuk membuka semua kategori.";
+
+        rolePill.textContent = state.user.role.toUpperCase();
+        rolePill.className =
+          "px-2.5 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-wider shrink-0 " +
+          (state.user.role === "admin"
+            ? "bg-amber-100 text-amber-800"
+            : state.user.role === "premium"
+            ? "bg-emerald-100 text-emerald-800"
+            : "bg-slate-100 text-slate-600");
+
+        if (state.user.role === "admin") {
+          adminTabBtn.classList.remove("hidden");
+          startAdminSync();
+        } else {
+          adminTabBtn.classList.add("hidden");
+          stopAdminSync();
+          if (state.activeTab === "Admin") switchTab("Gratis");
+        }
+      } else {
+        userBadge.textContent = "Tamu (Gratis)";
+        authOpenBtn.classList.remove("hidden");
+        logoutBtn.classList.add("hidden");
+        adminTabBtn.classList.add("hidden");
+        stopAdminSync();
+        statusTitle.textContent = "Mode Tamu (10 Kalimat Gratis)";
+        statusSub.textContent = "Login akun Premium untuk membuka semua kategori survival.";
+        rolePill.textContent = "FREE";
+        rolePill.className = "px-2.5 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-slate-100 text-slate-600 shrink-0";
+        if (state.activeTab === "Admin") switchTab("Gratis");
+      }
+      renderCurrentTab();
+    }
+
+    async function fetchCategory(key) {
+      if (state.cache[key]) return state.cache[key];
+      const meta = CATEGORY_FILES[key];
+      if (!meta) return [];
+      const res = await fetch(meta.file);
+      if (!res.ok) throw new Error("Gagal memuat " + meta.file);
+      const data = await res.json();
+      state.cache[key] = data;
+      return data;
+    }
+
+    async function loadTabPhrases(tab) {
+      if (tab === "Gratis") {
+        return await fetchCategory("gratis");
+      }
+      if (tab === "Survival") {
+        const keys = ["konbini", "restoran", "sampah", "kerja", "klinik", "apartemen"];
+        const targetKeys = state.activeCategory === "all" ? keys : [state.activeCategory];
+        const results = await Promise.all(targetKeys.map(fetchCategory));
+        return results.flat();
+      }
+      if (tab === "Dialek") {
+        const keys = ["kansai_ben", "gaul"];
+        const targetKeys = state.activeCategory === "all" ? keys : [state.activeCategory];
+        const results = await Promise.all(targetKeys.map(fetchCategory));
+        return results.flat();
+      }
+      if (tab === "Favorit") {
+        const allKeys = Object.keys(CATEGORY_FILES);
+        const results = await Promise.all(allKeys.map(fetchCategory));
+        return results.flat().filter((item) => state.favorites.has(item.id));
+      }
+      return [];
+    }
+
+    function renderCategoryPills() {
+      let pills = [];
+      if (state.activeTab === "Survival") {
+        pills = [
+          { key: "all", label: "Semua" },
+          { key: "konbini", label: "🏪 Konbini" },
+          { key: "restoran", label: "🍜 Restoran" },
+          { key: "sampah", label: "♻️ Sampah" },
+          { key: "kerja", label: "💼 Kerja" },
+          { key: "klinik", label: "🏥 Klinik" },
+          { key: "apartemen", label: "🏠 Apartemen" }
+        ];
+      } else if (state.activeTab === "Dialek") {
+        pills = [
+          { key: "all", label: "Semua" },
+          { key: "kansai_ben", label: "🏯 Kansai-ben" },
+          { key: "gaul", label: "🔥 Gaul" }
+        ];
+      }
+      if (pills.length === 0) {
+        categoryPills.innerHTML = "";
+        return;
+      }
+      categoryPills.innerHTML = pills
+        .map(
+          (p) => `
+          <button data-cat="${p.key}" class="cat-pill px-3 py-1 rounded-full text-xs font-bold whitespace-nowrap transition ${
+            state.activeCategory === p.key
+              ? "bg-rose-500 text-white shadow-sm"
+              : "bg-white text-slate-600 border border-slate-200 hover:bg-slate-100"
+          }">${p.label}</button>`
+        )
+        .join("");
+
+      categoryPills.querySelectorAll(".cat-pill").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.activeCategory = btn.dataset.cat;
+          renderCategoryPills();
+          renderCurrentTab();
+        });
+      });
+    }
+
+    function speakJapanese(text) {
+      if (!("speechSynthesis" in window)) {
+        showToast("Browser tidak mendukung suara TTS.");
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = "ja-JP";
+      utter.rate = 0.92;
+      window.speechSynthesis.speak(utter);
+    }
+
+    async function renderCurrentTab() {
+      if (state.activeTab === "Admin") {
+        phrasesSection.classList.add("hidden");
+        adminSection.classList.remove("hidden");
+        return;
+      }
+      adminSection.classList.add("hidden");
+      phrasesSection.classList.remove("hidden");
+      renderCategoryPills();
+
+      phrasesLoading.classList.remove("hidden");
+      phrasesList.innerHTML = "";
+
+      try {
+        let items = await loadTabPhrases(state.activeTab);
+        const q = state.search.trim().toLowerCase();
+        if (q) {
+          items = items.filter(
+            (i) =>
+              i.jp.toLowerCase().includes(q) ||
+              i.romaji.toLowerCase().includes(q) ||
+              i.id_mean.toLowerCase().includes(q) ||
+              i.context.toLowerCase().includes(q) ||
+              i.category.toLowerCase().includes(q)
+          );
+        }
+
+        phrasesLoading.classList.add("hidden");
+
+        if (items.length === 0) {
+          phrasesList.innerHTML = `
+            <div class="bg-white border border-slate-200 rounded-2xl p-8 text-center text-sm text-slate-500">
+              ${state.activeTab === "Favorit" ? "Belum ada kalimat favorit. Tekan ⭐ pada kartu kalimat untuk menyimpan." : "Tidak ada kalimat yang cocok."}
+            </div>`;
+          return;
+        }
+
+        const unlocked = hasPremiumAccess();
+        phrasesList.innerHTML = items
+          .map((item) => {
+            const isLocked = !item.isFree && !unlocked;
+            const isFav = state.favorites.has(item.id);
+            if (isLocked) {
+              return `
+              <article class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm relative overflow-hidden">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-700">${escapeHtml(item.category)}</span>
+                  <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-amber-100 text-amber-800">🔒 PREMIUM</span>
+                </div>
+                <div class="select-none blur-[4px] opacity-60 pointer-events-none space-y-1">
+                  <p class="font-jp text-lg font-bold text-slate-900">${escapeHtml(item.jp)}</p>
+                  <p class="text-xs font-semibold text-rose-600">${escapeHtml(item.romaji)}</p>
+                  <p class="text-sm font-bold text-slate-800">${escapeHtml(item.id_mean)}</p>
+                </div>
+                <div class="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+                  <p class="text-xs text-slate-500">Masuk dengan akun Premium untuk membuka kalimat ini.</p>
+                  <button type="button" class="unlock-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-900 text-white shrink-0">Buka</button>
+                </div>
+              </article>`;
+            }
+
+            return `
+            <article class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm hover:border-slate-300 transition">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <div class="flex items-center gap-1.5">
+                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-700">${escapeHtml(item.category)}</span>
+                  <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${item.isFree ? "bg-emerald-50 text-emerald-700" : "bg-indigo-50 text-indigo-700"}">
+                    ${item.isFree ? "GRATIS" : "PREMIUM"}
+                  </span>
+                </div>
+                <button type="button" data-fav="${escapeHtml(item.id)}" class="fav-btn text-base leading-none p-1 rounded-lg hover:bg-slate-100" title="Simpan favorit">
+                  ${isFav ? "⭐" : "☆"}
+                </button>
+              </div>
+
+              <p class="font-jp text-xl font-bold text-slate-900 leading-snug">${escapeHtml(item.jp)}</p>
+              <p class="text-xs font-bold text-rose-600 mt-1">${escapeHtml(item.romaji)}</p>
+              <p class="text-sm font-bold text-slate-800 mt-1.5">${escapeHtml(item.id_mean)}</p>
+              <p class="text-xs text-slate-600 mt-2 bg-slate-50 border border-slate-100 rounded-xl px-3 py-2 leading-relaxed">
+                💡 ${escapeHtml(item.context)}
+              </p>
+
+              <div class="flex items-center gap-2 mt-3">
+                <button type="button" data-speak="${escapeHtml(item.jp)}" class="speak-btn flex-1 py-2 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 active:scale-[0.98] text-white text-xs font-bold transition">
+                  🔊 Putar Suara
+                </button>
+                <button type="button" data-copy="${escapeHtml(item.jp)}" class="copy-btn py-2 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+                  📋 Salin
+                </button>
+              </div>
+            </article>`;
+          })
+          .join("");
+
+        phrasesList.querySelectorAll(".speak-btn").forEach((btn) =>
+          btn.addEventListener("click", () => speakJapanese(btn.dataset.speak))
+        );
+        phrasesList.querySelectorAll(".copy-btn").forEach((btn) =>
+          btn.addEventListener("click", async () => {
+            await navigator.clipboard.writeText(btn.dataset.copy);
+            showToast("Kalimat Jepang disalin!");
+          })
+        );
+        phrasesList.querySelectorAll(".fav-btn").forEach((btn) =>
+          btn.addEventListener("click", () => {
+            const id = btn.dataset.fav;
+            if (state.favorites.has(id)) state.favorites.delete(id);
+            else state.favorites.add(id);
+            localStorage.setItem("nk_favorites", JSON.stringify([...state.favorites]));
+            renderCurrentTab();
+          })
+        );
+        phrasesList.querySelectorAll(".unlock-btn").forEach((btn) =>
+          btn.addEventListener("click", openLoginModal)
+        );
+      } catch (err) {
+        phrasesLoading.classList.add("hidden");
+        phrasesList.innerHTML = `<div class="bg-rose-50 border border-rose-200 rounded-2xl p-4 text-xs font-bold text-rose-700">Gagal memuat data: ${escapeHtml(err.message)}</div>`;
+      }
+    }
+
+    function switchTab(tab) {
+      state.activeTab = tab;
+      state.activeCategory = "all";
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        const isTarget = btn.dataset.tab === tab;
+        if (btn.id === "admin-tab-btn") {
+          btn.className = isTarget
+            ? "tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-amber-400 text-slate-900 shadow-sm"
+            : "tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-amber-500/20 text-amber-300 border border-amber-500/40 hover:bg-amber-500/30";
+        } else {
+          btn.className = isTarget
+            ? "tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-white text-slate-900 shadow-sm"
+            : "tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-slate-800 text-slate-300 hover:text-white";
+        }
+      });
+      renderCurrentTab();
+    }
+
+    function openLoginModal() {
+      loginError.classList.add("hidden");
+      loginModal.classList.remove("hidden");
+      loginModal.classList.add("flex");
+      document.getElementById("login-username").focus();
+    }
+
+    function closeLoginModal() {
+      loginModal.classList.add("hidden");
+      loginModal.classList.remove("flex");
+    }
+
+    // Admin live sync
+    function startAdminSync() {
+      if (state.adminUnsub) return;
+      state.adminUnsub = onSnapshot(collection(db, "accounts"), (snapshot) => {
+        const accounts = [];
+        snapshot.forEach((d) => accounts.push(d.data()));
+        accounts.sort((a, b) => (a.username > b.username ? 1 : -1));
+        document.getElementById("adm-count").textContent = accounts.length;
+        renderAdminAccounts(accounts);
+      });
+    }
+
+    function stopAdminSync() {
+      if (state.adminUnsub) {
+        state.adminUnsub();
+        state.adminUnsub = null;
+      }
+    }
+
+    function renderAdminAccounts(accounts) {
+      const container = document.getElementById("admin-accounts-list");
+      container.innerHTML = accounts
+        .map((acc) => {
+          const isPrimary = acc.username === "saii";
+          return `
+          <div class="border border-slate-200 rounded-xl p-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 bg-slate-50/60">
+            <div class="min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="font-extrabold text-sm text-slate-900">@${escapeHtml(acc.username)}</span>
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase ${
+                  acc.role === "admin"
+                    ? "bg-amber-100 text-amber-800"
+                    : acc.role === "premium"
+                    ? "bg-emerald-100 text-emerald-800"
+                    : "bg-slate-200 text-slate-700"
+                }">${escapeHtml(acc.role)}</span>
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${
+                  acc.isActive ? "bg-emerald-50 text-emerald-700" : "bg-rose-100 text-rose-700"
+                }">${acc.isActive ? "Aktif" : "Nonaktif"}</span>
+              </div>
+              <p class="text-xs text-slate-600 mt-0.5">${escapeHtml(acc.displayName || "-")} • Pass: <code class="bg-white px-1.5 py-0.5 rounded border border-slate-200">${escapeHtml(acc.password)}</code></p>
+              ${acc.note ? `<p class="text-[11px] text-slate-500 mt-0.5">${escapeHtml(acc.note)}</p>` : ""}
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" data-edit="${escapeHtml(acc.username)}" class="adm-edit-btn px-2.5 py-1.5 rounded-lg text-xs font-bold bg-white border border-slate-200 hover:bg-slate-100">Edit</button>
+              <button type="button" data-toggle="${escapeHtml(acc.username)}" data-active="${acc.isActive}" class="adm-toggle-btn px-2.5 py-1.5 rounded-lg text-xs font-bold ${
+                acc.isActive ? "bg-amber-100 text-amber-800" : "bg-emerald-100 text-emerald-800"
+              }">${acc.isActive ? "Nonaktifkan" : "Aktifkan"}</button>
+              ${
+                isPrimary
+                  ? ""
+                  : `<button type="button" data-del="${escapeHtml(acc.username)}" class="adm-del-btn px-2.5 py-1.5 rounded-lg text-xs font-bold bg-rose-100 text-rose-700 hover:bg-rose-200">Hapus</button>`
+              }
+            </div>
+          </div>`;
+        })
+        .join("");
+
+      container.querySelectorAll(".adm-edit-btn").forEach((btn) =>
+        btn.addEventListener("click", () => {
+          const acc = accounts.find((a) => a.username === btn.dataset.edit);
+          if (!acc) return;
+          state.editingUsername = acc.username;
+          const uInput = document.getElementById("adm-username");
+          uInput.value = acc.username;
+          uInput.disabled = true;
+          document.getElementById("adm-password").value = acc.password;
+          document.getElementById("adm-display").value = acc.displayName || "";
+          document.getElementById("adm-role").value = acc.role;
+          document.getElementById("adm-note").value = acc.note || "";
+          document.getElementById("adm-active").checked = !!acc.isActive;
+          document.getElementById("adm-submit-btn").textContent = "Update Akun";
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        })
+      );
+
+      container.querySelectorAll(".adm-toggle-btn").forEach((btn) =>
+        btn.addEventListener("click", async () => {
+          const uname = btn.dataset.toggle;
+          const current = btn.dataset.active === "true";
+          await updateDoc(doc(db, "accounts", uname), { isActive: !current });
+          showToast(`Akun @${uname} ${!current ? "diaktifkan" : "dinonaktifkan"}.`);
+        })
+      );
+
+      container.querySelectorAll(".adm-del-btn").forEach((btn) =>
+        btn.addEventListener("click", async () => {
+          const uname = btn.dataset.del;
+          if (!confirm(`Hapus akun @${uname}?`)) return;
+          await deleteDoc(doc(db, "accounts", uname));
+          showToast(`Akun @${uname} dihapus.`);
+        })
+      );
+    }
+
+    function resetAdminForm() {
+      state.editingUsername = null;
+      document.getElementById("admin-account-form").reset();
+      document.getElementById("adm-username").disabled = false;
+      document.getElementById("adm-active").checked = true;
+      document.getElementById("adm-submit-btn").textContent = "Simpan Akun";
+    }
+
+    // Event Listeners
+    document.querySelectorAll(".tab-btn").forEach((btn) =>
+      btn.addEventListener("click", () => switchTab(btn.dataset.tab))
+    );
+
+    searchInput.addEventListener("input", (e) => {
+      state.search = e.target.value;
+      renderCurrentTab();
+    });
+
+    authOpenBtn.addEventListener("click", openLoginModal);
+    document.getElementById("auth-close-btn").addEventListener("click", closeLoginModal);
+    loginModal.addEventListener("click", (e) => {
+      if (e.target === loginModal) closeLoginModal();
+    });
+
+    logoutBtn.addEventListener("click", () => {
+      state.user = null;
+      localStorage.removeItem("nk_session");
+      updateAuthUI();
+      showToast("Berhasil keluar.");
+    });
+
+    loginForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      loginError.classList.add("hidden");
+      const username = document.getElementById("login-username").value.trim().toLowerCase();
+      const password = document.getElementById("login-password").value;
+      const btn = document.getElementById("login-submit-btn");
+      btn.disabled = true;
+      btn.textContent = "Memeriksa...";
+
+      try {
+        const snap = await getDoc(doc(db, "accounts", username));
+        if (!snap.exists()) {
+          throw new Error("Username tidak ditemukan.");
+        }
+        const data = snap.data();
+        if (data.password !== password) {
+          throw new Error("Password salah.");
+        }
+        if (!data.isActive) {
+          throw new Error("Akun sedang dinonaktifkan oleh Admin.");
+        }
+        state.user = {
+          username: data.username,
+          password: data.password,
+          role: data.role,
+          displayName: data.displayName || data.username,
+          isActive: data.isActive
+        };
+        localStorage.setItem("nk_session", JSON.stringify({ username: data.username, password: data.password }));
+        closeLoginModal();
+        updateAuthUI();
+        showToast(`Selamat datang, ${state.user.displayName}!`);
+      } catch (err) {
+        loginError.textContent = err.message;
+        loginError.classList.remove("hidden");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Masuk Sekarang";
+      }
+    });
+
+    document.getElementById("admin-reset-form").addEventListener("click", resetAdminForm);
+    document.getElementById("admin-account-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const username = document.getElementById("adm-username").value.trim().toLowerCase();
+      const password = document.getElementById("adm-password").value;
+      const displayName = document.getElementById("adm-display").value.trim() || username;
+      const role = document.getElementById("adm-role").value;
+      const note = document.getElementById("adm-note").value.trim();
+      const isActive = document.getElementById("adm-active").checked;
+
+      if (!/^[a-z0-9_.-]{1,64}$/.test(username)) {
+        showToast("Username hanya boleh huruf kecil, angka, _, ., -");
+        return;
+      }
+
+      try {
+        const ref = doc(db, "accounts", username);
+        if (state.editingUsername) {
+          await updateDoc(ref, { password, displayName, role, note, isActive });
+          showToast(`Akun @${username} diperbarui.`);
+        } else {
+          await setDoc(ref, {
+            username,
+            password,
+            role,
+            displayName,
+            isActive,
+            createdAt: serverTimestamp(),
+            note
+          });
+          showToast(`Akun @${username} dibuat.`);
+        }
+        resetAdminForm();
+      } catch (err) {
+        showToast("Gagal menyimpan: " + err.message);
+      }
+    });
+
+    // Init
+    (async () => {
+      renderCurrentTab();
+      await seedPrimaryAdmin();
+      await restoreSession();
+    })();
+  </script>
+</body>
+</html>
