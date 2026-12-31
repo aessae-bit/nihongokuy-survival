@@ -677,11 +677,13 @@
       renderCurrentTab();
     }
 
+    const DATA_VERSION = "20261231_v3";
+
     async function fetchCategory(key) {
       if (state.cache[key]) return state.cache[key];
       const meta = CATEGORY_FILES[key];
       if (!meta) return [];
-      const res = await fetch(meta.file);
+      const res = await fetch(`${meta.file}?v=${DATA_VERSION}`);
       if (!res.ok) throw new Error("Gagal memuat " + meta.file);
       const data = await res.json();
       state.cache[key] = data;
@@ -971,9 +973,13 @@
       document.querySelectorAll(".tab-btn").forEach((btn) => {
         const isTarget = btn.dataset.tab === tab;
         if (btn.id === "admin-tab-btn") {
-          btn.className = isTarget
-            ? "tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-amber-400 text-slate-900 shadow-sm"
-            : "tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-amber-500/20 text-amber-300 border border-amber-500/40 hover:bg-amber-500/30";
+          if (!isAdmin()) {
+            btn.className = "hidden tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-amber-500/20 text-amber-300 border border-amber-500/40 hover:bg-amber-500/30";
+          } else {
+            btn.className = isTarget
+              ? "tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-amber-400 text-slate-900 shadow-sm"
+              : "tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-amber-500/20 text-amber-300 border border-amber-500/40 hover:bg-amber-500/30";
+          }
         } else {
           btn.className = isTarget
             ? "tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-white text-slate-900 shadow-sm"
