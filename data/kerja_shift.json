@@ -98,5 +98,205 @@
     "id_mean": "Terima kasih atas kerja kerasnya. Saya permisi pulang duluan.",
     "context": "Kalimat wajib saat pulang kerja ketika rekan atau atasan masih berada di tempat kerja.",
     "isFree": false
+  },
+  {
+    "id": "ks_011",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "おはようございます。本日もよろしくお願いします",
+    "romaji": "Ohayou gozaimasu. Honjitsu mo yoroshiku onegaishimasu",
+    "id_mean": "Selamat pagi. Mohon kerja samanya juga untuk hari ini.",
+    "context": "Sapaan wajib saat datang ke tempat kerja (bahkan jika masuk shift siang/malam, sering tetap pakai 'ohayou gozaimasu').",
+    "isFree": false
+  },
+  {
+    "id": "ks_012",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "来月の希望休を提出しました",
+    "romaji": "Raigetsu no kiboukyuu wo teishutsu shimashita",
+    "id_mean": "Saya sudah mengajukan tanggal libur yang diinginkan untuk bulan depan.",
+    "context": "'Kiboukyuu' adalah pengajuan hari libur sebelum jadwal shift bulanan dibuat.",
+    "isFree": false
+  },
+  {
+    "id": "ks_013",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "もう少しシフトを増やすことはできますか？",
+    "romaji": "Mou sukoshi shifuto wo fuyasu koto wa dekimasu ka?",
+    "id_mean": "Apakah jam shift saya bisa ditambah sedikit?",
+    "context": "Cocok untuk pekerja paruh waktu (arubaito) yang ingin menambah jam kerja.",
+    "isFree": false
+  },
+  {
+    "id": "ks_014",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "夜勤のシフトに入ることは可能です",
+    "romaji": "Yakin no shifuto ni hairu koto wa kanou desu",
+    "id_mean": "Saya bersedia / bisa masuk untuk shift malam.",
+    "context": "Shift malam (22:00–05:00) di Jepang biasanya mendapat tambahan upah lembur malam minimal 25%.",
+    "isFree": false
+  },
+  {
+    "id": "ks_015",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "有給休暇を申請したいのですが",
+    "romaji": "Yuukyuu kyuuka wo shinsei shitai no desu ga",
+    "id_mean": "Saya ingin mengajukan cuti berbayar (Yuukyuu).",
+    "context": "Ajukan minimal 1–2 minggu sebelumnya sesuai aturan perusahaan.",
+    "isFree": false
+  },
+  {
+    "id": "ks_016",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "申し訳ありません、私のミスです",
+    "romaji": "Moushiwake arimasen, watashi no misu desu",
+    "id_mean": "Mohon maaf sebesar-besarnya, ini kesalahan saya.",
+    "context": "Di budaya kerja Jepang, akui kesalahan dengan cepat dan jujur lalu segera perbaiki.",
+    "isFree": false
+  },
+  {
+    "id": "ks_017",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "不良品が見つかりました",
+    "romaji": "Furyouhin ga mitsukarimashita",
+    "id_mean": "Ditemukan barang cacat / tidak lolos kualitas.",
+    "context": "Kalimat krusial untuk pekerja pabrik atau gudang saat menemukan produk rusak.",
+    "isFree": false
+  },
+  {
+    "id": "ks_018",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "在庫が足りなくなっています",
+    "romaji": "Zaiko ga tarinaku natte imasu",
+    "id_mean": "Stok barang/bahannya sudah menipis.",
+    "context": "Laporkan sebelum stok benar-benar habis agar operasional tidak terhenti.",
+    "isFree": false
+  },
+  {
+    "id": "ks_019",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "これはどこに置けばいいですか？",
+    "romaji": "Kore wa doko ni okeba ii desu ka?",
+    "id_mean": "Barang ini harus saya letakkan di mana?",
+    "context": "Tanyakan lokasi penyimpanan agar area kerja tetap rapi (5S: Seiri, Seiton, Seisou).",
+    "isFree": false
+  },
+  {
+    "id": "ks_020",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "次は何をすればいいですか？",
+    "romaji": "Tsugi wa nani wo sureba ii desu ka?",
+    "id_mean": "Selanjutnya saya harus mengerjakan apa?",
+    "context": "Menunjukkan inisiatif aktif setelah menyelesaikan tugas sebelumnya.",
+    "isFree": false
+  },
+  {
+    "id": "ks_021",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "お手伝いしましょうか？",
+    "romaji": "Otetsudai shimashou ka?",
+    "id_mean": "Apakah ada yang bisa saya bantu?",
+    "context": "Tawarkan bantuan ke rekan kerja yang terlihat kewalahan; nilai plus besar di tempat kerja.",
+    "isFree": false
+  },
+  {
+    "id": "ks_022",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "今、お時間よろしいでしょうか？",
+    "romaji": "Ima, ojikan yoroshii deshou ka?",
+    "id_mean": "Apakah Anda ada waktu sebentar sekarang?",
+    "context": "Pembuka sopan sebelum bertanya atau melapor ke atasan yang sedang sibuk.",
+    "isFree": false
+  },
+  {
+    "id": "ks_023",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "休憩から戻りました",
+    "romaji": "Kyuukei kara modorimashita",
+    "id_mean": "Saya sudah kembali dari istirahat.",
+    "context": "Beri tahu rekan atau leader saat Anda kembali ke posisi kerja.",
+    "isFree": false
+  },
+  {
+    "id": "ks_024",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "安全確認をお願いします",
+    "romaji": "Anzen kakunin wo onegaishimasu",
+    "id_mean": "Tolong lakukan pengecekan keselamatan.",
+    "context": "Sangat penting di lingkungan konstruksi, pabrik, dan gudang alat berat.",
+    "isFree": false
+  },
+  {
+    "id": "ks_025",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "作業中に指を切ってしまいました",
+    "romaji": "Sagyou-chuu ni yubi wo kitte shimaimashita",
+    "id_mean": "Jari saya tergores/terluka saat bekerja.",
+    "context": "Segera lapor ke atasan untuk pertolongan pertama (P3K) dan catatan kecelakaan kerja.",
+    "isFree": false
+  },
+  {
+    "id": "ks_026",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "タイムカードを押し忘れました",
+    "romaji": "Taimu kaado wo oshiwasuremashita",
+    "id_mean": "Saya lupa menekan kartu absen (time card).",
+    "context": "Segera lapor ke bagian HR atau manajer agar jam kerja Anda tetap tercatat di slip gaji.",
+    "isFree": false
+  },
+  {
+    "id": "ks_027",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "お祈りの時間を5分ほどいただいてもいいですか？",
+    "romaji": "Oinori no jikan wo gofun hodo itadaite mo ii desu ka?",
+    "id_mean": "Bolehkah saya minta waktu sekitar 5 menit untuk beribadah (salat)?",
+    "context": "Komunikasikan baik-baik saat jam istirahat atau pergantian proses agar tidak mengganggu alur tim.",
+    "isFree": false
+  },
+  {
+    "id": "ks_028",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "給料明細について質問があります",
+    "romaji": "Kyuuryou meisai ni tsuite shitsumon ga arimasu",
+    "id_mean": "Saya ada pertanyaan mengenai rincian slip gaji.",
+    "context": "Tanyakan sopan ke bagian administrasi/HR jika ada hitungan jam lembur atau potongan yang kurang jelas.",
+    "isFree": false
+  },
+  {
+    "id": "ks_029",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "明日は早番なので、早めに帰ります",
+    "romaji": "Ashita wa hayaban na node, hayame ni kaerimasu",
+    "id_mean": "Karena besok saya masuk shift pagi, saya pulang lebih awal.",
+    "context": "'Hayaban' = shift pagi, 'Osoban' = shift sore/malam.",
+    "isFree": false
+  },
+  {
+    "id": "ks_030",
+    "category": "Kerja & Shift",
+    "tab": "Kerja & Shift",
+    "jp": "今日もありがとうございました。また明日もよろしくお願いします",
+    "romaji": "Kyou mo arigatou gozaimashita. Mata ashita mo yoroshiku onegaishimasu",
+    "id_mean": "Terima kasih juga untuk hari ini. Mohon kerja samanya besok.",
+    "context": "Kalimat penutup yang sangat sopan dan meninggalkan kesan baik bagi atasan dan rekan kerja.",
+    "isFree": false
   }
 ]

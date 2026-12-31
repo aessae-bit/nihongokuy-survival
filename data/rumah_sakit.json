@@ -98,5 +98,205 @@
     "id_mean": "Apakah obat ini diminum setelah makan?",
     "context": "Pastikan aturan minum obat dengan apoteker: 'shokuzen' (sebelum makan) atau 'shokugo' (sesudah makan).",
     "isFree": false
+  },
+  {
+    "id": "rs_hosp_011",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "問診票の書き方がわかりません",
+    "romaji": "Monshinhyou no kakikata ga wakarimasen",
+    "id_mean": "Saya tidak tahu cara mengisi formulir pemeriksaan pasien.",
+    "context": "Minta bantuan staf resepsionis atau tunjuk bagian kanji yang tidak dimengerti.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_012",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "診察券を忘れました",
+    "romaji": "Shinsatsuken wo wasuremashita",
+    "id_mean": "Saya lupa membawa kartu pasien.",
+    "context": "Sebutkan nama lengkap dan tanggal lahir agar petugas bisa mencari data Anda.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_013",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "予約をキャンセル・変更したいです",
+    "romaji": "Yoyaku wo kyanseru / henkou shitai desu",
+    "id_mean": "Saya ingin membatalkan atau mengubah jadwal janji temu.",
+    "context": "Hubungi klinik sesegera mungkin jika tidak bisa datang sesuai jadwal reservasi.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_014",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "どのくらい待ちますか？",
+    "romaji": "Donokurai machimasu ka?",
+    "id_mean": "Kira-kira harus menunggu berapa lama?",
+    "context": "Berguna saat ruang tunggu klinik ramai dan Anda perlu memperkirakan waktu.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_015",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "喉が痛くて、声が出ません",
+    "romaji": "Nodo ga itakute, koe ga demasen",
+    "id_mean": "Tenggorokan saya sakit dan suara saya tidak keluar.",
+    "context": "Sampaikan gejala radang tenggorokan atau flu berat ke dokter THT/umum.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_016",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "鼻水とくしゃみが止まりません",
+    "romaji": "Hanamizu to kushami ga tomarimasen",
+    "id_mean": "Pilek dan bersin saya tidak berhenti.",
+    "context": "Sering terjadi saat flu atau alergi serbuk bunga (kafunshou) di musim semi.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_017",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "めまいがして、ふらふらします",
+    "romaji": "Memai ga shite, furafura shimasu",
+    "id_mean": "Saya pusing berputar dan terasa limbung.",
+    "context": "Segera beri tahu perawat jika merasa mau pingsan atau pusing berat agar bisa duduk/berbaring.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_018",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "下痢が続いていて、食欲がありません",
+    "romaji": "Geri ga tsuzuite ite, shokuyoku ga arimasen",
+    "id_mean": "Diare saya berlanjut terus dan tidak nafsu makan.",
+    "context": "Dokter bisa meresepkan obat lambung/pencernaan dan menyarankan cairan elektrolit.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_019",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "転んで足を捻挫しました",
+    "romaji": "Koronde ashi wo nenza shimashita",
+    "id_mean": "Saya terjatuh dan kaki saya terkilir.",
+    "context": "Untuk cedera otot, sendi, atau tulang, kunjungi klinik ortopedi (seikeigeka).",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_020",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "皮膚がかゆくて、赤くなっています",
+    "romaji": "Hifu ga kayukute, akaku natte imasu",
+    "id_mean": "Kulit saya gatal dan memerah.",
+    "context": "Gunakan di dokter kulit (hifuka) saat mengalami ruam, eksim, atau alergi.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_021",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "奥歯がすごく痛みます",
+    "romaji": "Okuba ga sugoku itamimasu",
+    "id_mean": "Gigi geraham saya sakit sekali.",
+    "context": "Untuk masalah gigi, buat janji terlebih dahulu ke dokter gigi (haisha / shika).",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_022",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "血液検査とレントゲンを撮りますか？",
+    "romaji": "Ketsueki kensa to rentogen wo torimasu ka?",
+    "id_mean": "Apakah perlu tes darah dan rontgen?",
+    "context": "Menanyakan prosedur pemeriksaan lanjutan yang disarankan dokter.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_023",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "妊娠している可能性があります",
+    "romaji": "Ninshin shite iru kanousei ga arimasu",
+    "id_mean": "Ada kemungkinan saya sedang hamil.",
+    "context": "Sangat penting disampaikan sebelum rontgen atau pemberian resep obat tertentu.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_024",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "豚肉由来の成分（ゼラチンなど）は避けたいです",
+    "romaji": "Butaniku yurai no seibun (zerachin nado) wa saketai desu",
+    "id_mean": "Saya ingin menghindari bahan turunan babi (seperti gelatin kapsul).",
+    "context": "Sampaikan ke dokter atau apoteker agar dicarikan bentuk tablet atau kapsul nabati jika tersedia.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_025",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "お薬手帳を持っています",
+    "romaji": "Okusuri techou wo motte imasu",
+    "id_mean": "Saya membawa buku catatan obat (Okusuri Techou).",
+    "context": "Menunjukkan Okusuri Techou di apotek membantu apoteker mengecek riwayat obat dan membuat biaya lebih hemat.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_026",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "ジェネリック医薬品でもいいですか？",
+    "romaji": "Jenerikku iyakuhin demo ii desu ka?",
+    "id_mean": "Apakah saya boleh pilih obat generik saja?",
+    "context": "Obat generik di Jepang kandungannya sama dengan obat paten tapi harganya jauh lebih murah.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_027",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "この薬を飲むと眠くなりますか？",
+    "romaji": "Kono kusuri wo nomu to nemuku narimasu ka?",
+    "id_mean": "Apakah obat ini menyebabkan kantuk?",
+    "context": "Penting ditanyakan jika Anda harus bekerja, mengoperasikan mesin, atau menyetir.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_028",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "何回分のお薬が出ますか？",
+    "romaji": "Nankaibun no okusuri ga demasu ka?",
+    "id_mean": "Obat ini diberikan untuk berapa kali minum / berapa hari?",
+    "context": "Memastikan durasi pengobatan dan kapan harus kontrol ulang jika belum sembuh.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_029",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "クレジットカードで払えますか？",
+    "romaji": "Kurejitto kaado de haraemasu ka?",
+    "id_mean": "Apakah bisa bayar dengan kartu kredit?",
+    "context": "Beberapa klinik kecil hanya menerima uang tunai, jadi sebaiknya siapkan cash juga.",
+    "isFree": false
+  },
+  {
+    "id": "rs_hosp_030",
+    "category": "Rumah Sakit",
+    "tab": "Rumah Sakit",
+    "jp": "救急車を呼んでください！",
+    "romaji": "Kyuukyuusha wo yonde kudasai!",
+    "id_mean": "Tolong panggilkan ambulans!",
+    "context": "Dalam kondisi darurat medis di Jepang, hubungi nomor 119 (gratis).",
+    "isFree": false
   }
 ]

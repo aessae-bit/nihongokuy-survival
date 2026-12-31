@@ -7,6 +7,8 @@
   <meta name="description" content="Nihongo Kuy — Survival Japanese: frasa bahasa Jepang praktis untuk Konbini, Restoran, Rumah Sakit, Kerja & Shift, Apartemen, Kansai-ben & Gaul." />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/icon-192.png" />
   <link rel="manifest" href="/manifest.json" />
   <title>Nihongo Kuy — Survival Japanese</title>
   <script src="https://cdn.tailwindcss.com"></script>
@@ -30,10 +32,8 @@
   <!-- TOP HEADER -->
   <header class="sticky top-0 z-30 bg-slate-900 text-white shadow-md">
     <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
-      <div class="flex items-center gap-2.5 min-w-0">
-        <div class="w-9 h-9 rounded-xl bg-rose-500 flex items-center justify-center font-jp font-bold text-lg shrink-0 shadow-sm">
-          日
-        </div>
+      <div class="flex items-center gap-3 min-w-0">
+        <img src="/assets/logo.png" alt="NihongoKuy Mascot" class="w-10 h-10 rounded-xl object-cover ring-2 ring-rose-400/70 shadow-sm shrink-0 bg-white" />
         <div class="min-w-0">
           <h1 class="font-extrabold text-base leading-tight tracking-tight truncate">Nihongo Kuy</h1>
           <p class="text-[11px] text-slate-300 font-medium truncate">Survival Japanese • Hemat Kuota</p>
@@ -54,7 +54,7 @@
     </div>
 
     <!-- NAVIGATION TABS -->
-    <nav class="max-w-3xl mx-auto px-4 pb-2.5 flex items-center gap-2 overflow-x-auto no-scrollbar">
+    <nav class="max-w-3xl mx-auto px-4 pb-2.5 flex items-center gap-2 overflow-x-auto md:flex-wrap no-scrollbar">
       <button data-tab="Gratis" class="tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-white text-slate-900 shadow-sm">
         ✨ Gratis (10)
       </button>
@@ -66,6 +66,15 @@
       </button>
       <button data-tab="Kerja & Shift" class="tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-slate-800 text-slate-300 hover:text-white">
         ⏰ Kerja &amp; Shift
+      </button>
+      <button data-tab="Ngobrol Pacar" class="tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-slate-800 text-slate-300 hover:text-white">
+        💕 Ngobrol Pacar
+      </button>
+      <button data-tab="Ngobrol Teman" class="tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-slate-800 text-slate-300 hover:text-white">
+        🍻 Ngobrol Teman
+      </button>
+      <button data-tab="Dokumen & Urusan Kota" class="tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-slate-800 text-slate-300 hover:text-white">
+        🏛️ Dokumen &amp; Kota
       </button>
       <button data-tab="Dialek" class="tab-btn px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap bg-slate-800 text-slate-300 hover:text-white">
         🗣️ Kansai &amp; Gaul
@@ -83,10 +92,13 @@
   <main class="flex-1 max-w-3xl w-full mx-auto px-4 py-4 space-y-4">
 
     <!-- ACCOUNT STATUS BANNER -->
-    <div id="status-banner" class="flex items-center justify-between gap-3 bg-white border border-slate-200 rounded-2xl px-4 py-2.5 shadow-sm">
-      <div class="min-w-0">
-        <p id="status-title" class="text-xs font-bold text-slate-800 truncate">Mode Tamu (10 Kalimat Gratis)</p>
-        <p id="status-sub" class="text-[11px] text-slate-500 truncate">Login akun Premium untuk membuka semua kategori survival.</p>
+    <div id="status-banner" class="flex items-center justify-between gap-3 bg-white border border-slate-200 rounded-2xl px-4 py-3 shadow-sm">
+      <div class="flex items-center gap-3 min-w-0">
+        <img src="/assets/logo.png" alt="NihongoKuy" class="w-11 h-11 rounded-2xl object-cover ring-2 ring-slate-100 shadow-sm shrink-0 bg-white" />
+        <div class="min-w-0">
+          <p id="status-title" class="text-xs font-bold text-slate-800 truncate">Mode Tamu (10 Kalimat Gratis)</p>
+          <p id="status-sub" class="text-[11px] text-slate-500 truncate">Login akun Premium untuk membuka semua kategori survival.</p>
+        </div>
       </div>
       <span id="role-pill" class="px-2.5 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-slate-100 text-slate-600 shrink-0">
         FREE
@@ -213,6 +225,9 @@
                 <option value="Apartemen">Apartemen</option>
                 <option value="Rumah Sakit">Rumah Sakit</option>
                 <option value="Kerja & Shift">Kerja &amp; Shift</option>
+                <option value="Ngobrol Pacar">Ngobrol Pacar</option>
+                <option value="Ngobrol Teman">Ngobrol Teman</option>
+                <option value="Dokumen & Urusan Kota">Dokumen &amp; Urusan Kota</option>
                 <option value="Kansai-ben">Kansai-ben</option>
                 <option value="Gaul">Gaul</option>
               </select>
@@ -268,12 +283,15 @@
   <!-- LOGIN MODAL -->
   <div id="login-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
     <div class="bg-white w-full max-w-sm rounded-3xl p-6 shadow-2xl space-y-4">
-      <div class="flex items-center justify-between">
-        <div>
-          <h2 class="text-lg font-extrabold text-slate-900">Masuk Akun</h2>
-          <p class="text-xs text-slate-500">Gunakan username &amp; password terdaftar.</p>
+      <div class="flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <img src="/assets/logo.png" alt="NihongoKuy Mascot" class="w-12 h-12 rounded-2xl object-cover ring-2 ring-rose-200 shadow-sm shrink-0 bg-white" />
+          <div>
+            <h2 class="text-lg font-extrabold text-slate-900">Masuk Akun</h2>
+            <p class="text-xs text-slate-500">Gunakan username &amp; password terdaftar.</p>
+          </div>
         </div>
-        <button id="auth-close-btn" type="button" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600 font-bold">✕</button>
+        <button id="auth-close-btn" type="button" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600 font-bold shrink-0">✕</button>
       </div>
 
       <form id="login-form" class="space-y-3">
@@ -338,6 +356,9 @@
       apartemen: { file: "/data/apartemen.json", label: "Apartemen", tab: "Survival", free: false },
       rumah_sakit: { file: "/data/rumah_sakit.json", label: "Rumah Sakit", tab: "Rumah Sakit", free: false },
       kerja_shift: { file: "/data/kerja_shift.json", label: "Kerja & Shift", tab: "Kerja & Shift", free: false },
+      ngobrol_pacar: { file: "/data/ngobrol_pacar.json", label: "Ngobrol Pacar", tab: "Ngobrol Pacar", free: false },
+      ngobrol_teman: { file: "/data/ngobrol_teman.json", label: "Ngobrol Teman", tab: "Ngobrol Teman", free: false },
+      dokumen_kota: { file: "/data/dokumen_kota.json", label: "Dokumen & Urusan Kota", tab: "Dokumen & Urusan Kota", free: false },
       kansai_ben: { file: "/data/kansai_ben.json", label: "Kansai-ben", tab: "Dialek", free: false },
       gaul: { file: "/data/gaul.json", label: "Gaul", tab: "Dialek", free: false }
     };
@@ -351,6 +372,9 @@
       "Apartemen": "apartemen",
       "Rumah Sakit": "rumah_sakit",
       "Kerja & Shift": "kerja_shift",
+      "Ngobrol Pacar": "ngobrol_pacar",
+      "Ngobrol Teman": "ngobrol_teman",
+      "Dokumen & Urusan Kota": "dokumen_kota",
       "Kansai-ben": "kansai_ben",
       "Gaul": "gaul"
     };
@@ -364,6 +388,9 @@
       "Apartemen": "Survival",
       "Rumah Sakit": "Rumah Sakit",
       "Kerja & Shift": "Kerja & Shift",
+      "Ngobrol Pacar": "Ngobrol Pacar",
+      "Ngobrol Teman": "Ngobrol Teman",
+      "Dokumen & Urusan Kota": "Dokumen & Urusan Kota",
       "Kansai-ben": "Dialek",
       "Gaul": "Dialek"
     };
@@ -584,6 +611,21 @@
       if (tab === "Kerja & Shift") {
         const base = await fetchCategory("kerja_shift");
         const custom = state.customPhrases.filter((p) => p.category === "Kerja & Shift");
+        return [...custom, ...base];
+      }
+      if (tab === "Ngobrol Pacar") {
+        const base = await fetchCategory("ngobrol_pacar");
+        const custom = state.customPhrases.filter((p) => p.category === "Ngobrol Pacar");
+        return [...custom, ...base];
+      }
+      if (tab === "Ngobrol Teman") {
+        const base = await fetchCategory("ngobrol_teman");
+        const custom = state.customPhrases.filter((p) => p.category === "Ngobrol Teman");
+        return [...custom, ...base];
+      }
+      if (tab === "Dokumen & Urusan Kota") {
+        const base = await fetchCategory("dokumen_kota");
+        const custom = state.customPhrases.filter((p) => p.category === "Dokumen & Urusan Kota");
         return [...custom, ...base];
       }
       if (tab === "Dialek") {

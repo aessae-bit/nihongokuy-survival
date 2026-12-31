@@ -1,0 +1,302 @@
+[
+  {
+    "id": "dk_001",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "転入届を出したいのですが",
+    "romaji": "Tennyuu todoke wo dashitai no desu ga",
+    "id_mean": "Saya ingin mengurus laporan pindah masuk alamat.",
+    "context": "Wajib diurus di kantor kota (Shiyakusho/Kuyakusho) dalam 14 hari setelah pindah ke kota baru.",
+    "isFree": false
+  },
+  {
+    "id": "dk_002",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "転出証明書を持っています",
+    "romaji": "Tenshutsu shoumeisho wo motte imasu",
+    "id_mean": "Saya membawa surat keterangan pindah keluar.",
+    "context": "Surat ini didapat dari kantor kota lama untuk diserahkan ke kantor kota baru.",
+    "isFree": false
+  },
+  {
+    "id": "dk_003",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "住民票の写しを一通ください",
+    "romaji": "Juuminhyou no utsushi wo ittsuu kudasai",
+    "id_mean": "Saya minta satu lembar salinan kartu keluarga/domisili (Juuminhyou).",
+    "context": "Juuminhyou sering dibutuhkan untuk daftar kerja, buat rekening bank, atau perpanjangan visa.",
+    "isFree": false
+  },
+  {
+    "id": "dk_004",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "マイナンバーカードの申請をしたいです",
+    "romaji": "Mai nanbaa kaado no shinsei wo shitai desu",
+    "id_mean": "Saya ingin mendaftar kartu My Number.",
+    "context": "Kartu identitas multifungsi di Jepang yang juga berfungsi sebagai kartu asuransi kesehatan.",
+    "isFree": false
+  },
+  {
+    "id": "dk_005",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "マイナンバーカードの暗証番号を忘れました",
+    "romaji": "Mai nanbaa kaado no anshou bangou wo wasuremashita",
+    "id_mean": "Saya lupa PIN kartu My Number saya.",
+    "context": "Bawa kartu My Number dan Zairyu Card ke loket Shiyakusho untuk reset PIN.",
+    "isFree": false
+  },
+  {
+    "id": "dk_006",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "国民健康保険に加入したいです",
+    "romaji": "Kokumin kenkou hoken ni kanyuu shitai desu",
+    "id_mean": "Saya ingin mendaftar Asuransi Kesehatan Nasional.",
+    "context": "Wajib dimiliki penduduk di Jepang (jika belum ikut Shakai Hoken dari perusahaan).",
+    "isFree": false
+  },
+  {
+    "id": "dk_007",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "住所変更の手続きをお願いします",
+    "romaji": "Juusho henkou no tetsuzuki wo onegaishimasu",
+    "id_mean": "Tolong bantu proses perubahan alamat.",
+    "context": "Digunakan di Shiyakusho, bank, maupun kantor pos saat pindah tempat tinggal.",
+    "isFree": false
+  },
+  {
+    "id": "dk_008",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "在留カードとパスポートを持っています",
+    "romaji": "Zairyuu kaado to pasupooto wo motte imasu",
+    "id_mean": "Saya membawa Kartu Tinggal (Zairyu Card) dan paspor.",
+    "context": "Dua dokumen wajib yang selalu diminta saat mengurus administrasi resmi.",
+    "isFree": false
+  },
+  {
+    "id": "dk_009",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "ここには何を書けばいいですか？",
+    "romaji": "Koko ni wa nani wo kakeba ii desu ka?",
+    "id_mean": "Di bagian ini saya harus menulis apa?",
+    "context": "Tunjuk kolom formulir yang membingungkan agar dibantu petugas loket.",
+    "isFree": false
+  },
+  {
+    "id": "dk_010",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "印鑑は持っていません。サインでもいいですか？",
+    "romaji": "Inkan wa motte imasen. Sain demo ii desu ka?",
+    "id_mean": "Saya tidak punya stempel nama (inkan). Boleh pakai tanda tangan saja?",
+    "context": "Banyak instansi dan bank sekarang menerima tanda tangan untuk warga asing.",
+    "isFree": false
+  },
+  {
+    "id": "dk_011",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "銀行口座を開設したいです",
+    "romaji": "Ginkou kouza wo kaisetsu shitai desu",
+    "id_mean": "Saya ingin membuka rekening bank.",
+    "context": "Biasanya di bank (seperti Yuucho/JP Bank) perlu Zairyu Card, paspor, nomor HP, dan alamat.",
+    "isFree": false
+  },
+  {
+    "id": "dk_012",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "キャッシュカードの暗証番号を変更したいです",
+    "romaji": "Kyasshu kaado no anshou bangou wo henkou shitai desu",
+    "id_mean": "Saya ingin mengganti PIN kartu ATM.",
+    "context": "Ucapkan di loket bank dengan membawa buku tabungan (tsuuchou) dan kartu identitas.",
+    "isFree": false
+  },
+  {
+    "id": "dk_013",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "海外へ送金したいのですが",
+    "romaji": "Kaigai e soukin shitai no desu ga",
+    "id_mean": "Saya ingin mengirim uang ke luar negeri.",
+    "context": "Kirim uang lewat bank atau layanan remitansi biasanya membutuhkan kartu My Number.",
+    "isFree": false
+  },
+  {
+    "id": "dk_014",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "通帳を再発行してください",
+    "romaji": "Tsuuchou wo saihakkou shite kudasai",
+    "id_mean": "Tolong terbitkan ulang buku tabungan saya.",
+    "context": "Gunakan jika buku tabungan hilang atau halaman transaksi sudah penuh.",
+    "isFree": false
+  },
+  {
+    "id": "dk_015",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "この荷物をインドネシアへ送りたいです",
+    "romaji": "Kono nimotsu wo Indoneshia e okuritai desu",
+    "id_mean": "Saya ingin mengirim paket ini ke Indonesia.",
+    "context": "Ucapkan di loket kantor pos (Yuubinkyoku); pengiriman internasional perlu label elektronik.",
+    "isFree": false
+  },
+  {
+    "id": "dk_016",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "航空便と船便、どちらが安いですか？",
+    "romaji": "Koukuubin to funabin, dochira ga yasui desu ka?",
+    "id_mean": "Kirim lewat udara atau laut, mana yang lebih murah?",
+    "context": "'Funabin' (jalur laut) jauh lebih murah untuk barang berat, tapi butuh 1–3 bulan.",
+    "isFree": false
+  },
+  {
+    "id": "dk_017",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "書留で送ってください",
+    "romaji": "Kakitome de okutte kudasai",
+    "id_mean": "Tolong kirim sebagai surat tercatat (registered mail).",
+    "context": "Penting saat mengirim dokumen berharga (seperti paspor/kontrak) agar bisa dilacak.",
+    "isFree": false
+  },
+  {
+    "id": "dk_018",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "不在票が入っていました。荷物を受け取りたいです",
+    "romaji": "Fuzaihyou ga haitte imashita. Nimotsu wo uketoritai desu",
+    "id_mean": "Ada slip kurir saat saya tidak di rumah. Saya mau mengambil paketnya.",
+    "context": "Bawa kertas slip (fuzaihyou) dan Zairyu Card ke kantor pos/cabang kurir terdekat.",
+    "isFree": false
+  },
+  {
+    "id": "dk_019",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "再配達をお願いします",
+    "romaji": "Saihaitatsu wo onegaishimasu",
+    "id_mean": "Tolong jadwalkan pengantaran ulang.",
+    "context": "Bisa juga lewat QR code di kertas fuzaihyou untuk pilih jam pengantaran ulang.",
+    "isFree": false
+  },
+  {
+    "id": "dk_020",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "置き配でお願いします",
+    "romaji": "Okihai de onegaishimasu",
+    "id_mean": "Tolong taruh saja di depan pintu (drop-off).",
+    "context": "'Okihai' sangat praktis kalau kamu sering tidak di rumah saat kurir datang.",
+    "isFree": false
+  },
+  {
+    "id": "dk_021",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "ここにサインすればいいですか？",
+    "romaji": "Koko ni sain sureba ii desu ka?",
+    "id_mean": "Saya tanda tangan di sini ya?",
+    "context": "Tanyakan saat kurir menyerahkan paket dan menyodorkan tablet/kertas tanda terima.",
+    "isFree": false
+  },
+  {
+    "id": "dk_022",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "この払込票を支払いたいです",
+    "romaji": "Kono haraikomihyou wo shiharaitai desu",
+    "id_mean": "Saya mau membayar tagihan ini.",
+    "context": "Serahkan kertas tagihan listrik, air, gas, atau belanja online ke kasir konbini.",
+    "isFree": false
+  },
+  {
+    "id": "dk_023",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "公共料金は現金払いのみですか？",
+    "romaji": "Koukyou ryoukin wa genkin barai nomi desu ka?",
+    "id_mean": "Apakah bayar tagihan utilitas hanya bisa pakai uang tunai?",
+    "context": "Di konbini, hampir semua tagihan/pajak hanya menerima uang tunai (kecuali metode khusus seperti nanaco/FamiPay).",
+    "isFree": false
+  },
+  {
+    "id": "dk_024",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "領収書をいただけますか？",
+    "romaji": "Ryoushuusho wo itadakemasu ka?",
+    "id_mean": "Bisa minta bukti pembayarannya (kuitansi)?",
+    "context": "Selalu simpan struk bukti bayar tagihan/asuransi sebagai arsip jika suatu saat ditanyakan.",
+    "isFree": false
+  },
+  {
+    "id": "dk_025",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "支払い期限が過ぎてしまいました",
+    "romaji": "Shiharai kigen ga sugite shimaimashita",
+    "id_mean": "Tanggal jatuh tempo pembayarannya sudah lewat.",
+    "context": "Jika lewat tanggal di kertas tagihan konbini, biasanya harus minta slip baru atau bayar di loket kota/bank.",
+    "isFree": false
+  },
+  {
+    "id": "dk_026",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "課税証明書を発行してください",
+    "romaji": "Kazei shoumeisho wo hakkou shite kudasai",
+    "id_mean": "Tolong terbitkan surat keterangan pajak (Kazei Shoumeisho).",
+    "context": "Dokumen penting dari Shiyakusho yang wajib dilampirkan saat perpanjangan visa kerja.",
+    "isFree": false
+  },
+  {
+    "id": "dk_027",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "納税証明書も必要です",
+    "romaji": "Nouzei shoumeisho mo hitsuyou desu",
+    "id_mean": "Saya juga butuh surat bukti pembayaran pajak (Nouzei Shoumeisho).",
+    "context": "Biasanya diminta bersamaan dengan Kazei Shoumeisho untuk urusan imigrasi.",
+    "isFree": false
+  },
+  {
+    "id": "dk_028",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "年金の手続きをしたいです",
+    "romaji": "Nenkin no tetsuzuki wo shitai desu",
+    "id_mean": "Saya ingin mengurus administrasi dana pensiun (Nenkin).",
+    "context": "Untuk daftar atau cek status Kokumin Nenkin di kantor kota.",
+    "isFree": false
+  },
+  {
+    "id": "dk_029",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "どの窓口に行けばいいですか？",
+    "romaji": "Dono madoguchi ni ikeba ii desu ka?",
+    "id_mean": "Saya harus pergi ke loket nomor berapa?",
+    "context": "Tanyakan ke petugas informasi di pintu masuk Shiyakusho agar tidak salah antre.",
+    "isFree": false
+  },
+  {
+    "id": "dk_030",
+    "category": "Dokumen & Urusan Kota",
+    "tab": "Dokumen & Urusan Kota",
+    "jp": "日本語があまり得意ではないので、ゆっくり話してください",
+    "romaji": "Nihongo ga amari tokui dewa nai node, yukkuri hanashite kudasai",
+    "id_mean": "Bahasa Jepang saya belum terlalu lancar, tolong bicara pelan-pelan ya.",
+    "context": "Petugas kantor kota/bank akan sangat terbantu dan bicara lebih jelas setelah mendengar kalimat ini.",
+    "isFree": false
+  }
+]

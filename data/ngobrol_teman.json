@@ -1,0 +1,302 @@
+[
+  {
+    "id": "nt_001",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "最近どう？元気？",
+    "romaji": "Saikin dou? Genki?",
+    "id_mean": "Belakangan gimana kabarnya? Sehat?",
+    "context": "Sapaan santai (tameguchi) saat ketemu teman yang sudah lama nggak ngobrol.",
+    "isFree": false
+  },
+  {
+    "id": "nt_002",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "今、暇してる？",
+    "romaji": "Ima, hima shiteru?",
+    "id_mean": "Sekarang lagi santai / nggak sibuk?",
+    "context": "Buat ngecek apakah temanmu lagi kosong sebelum diajak nongkrong.",
+    "isFree": false
+  },
+  {
+    "id": "nt_003",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "今日このあと飲みに行かない？",
+    "romaji": "Kyou kono ato nomi ni ikanai?",
+    "id_mean": "Habis ini mau nongkrong minum nggak?",
+    "context": "Ajakan klasik sepulang kerja atau kuliah untuk ke izakaya/kafe.",
+    "isFree": false
+  },
+  {
+    "id": "nt_004",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "いいね、行こう行こう！",
+    "romaji": "Ii ne, ikou ikou!",
+    "id_mean": "Boleh tuh, gas ayo!",
+    "context": "Respons antusias saat setuju dengan ajakan teman.",
+    "isFree": false
+  },
+  {
+    "id": "nt_005",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "ごめん、今日はちょっと厳しいかも",
+    "romaji": "Gomen, kyou wa chotto kibishii kamo",
+    "id_mean": "Sori, kayaknya hari ini agak susah deh.",
+    "context": "Cara halus dan natural menolak ajakan teman tanpa menyinggung.",
+    "isFree": false
+  },
+  {
+    "id": "nt_006",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "マジで！？信じられない！",
+    "romaji": "Maji de!? Shinjirarenai!",
+    "id_mean": "Seriusan?! Nggak nyangka banget!",
+    "context": "Menimpali cerita teman yang bikin kaget.",
+    "isFree": false
+  },
+  {
+    "id": "nt_007",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "うそでしょ、やばっ！",
+    "romaji": "Uso desho, yaba!",
+    "id_mean": "Masa sih, gila banget!",
+    "context": "Ekspresi kaget santai saat dengar gosip atau kejadian seru.",
+    "isFree": false
+  },
+  {
+    "id": "nt_008",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "わかるー！めっちゃそれな！",
+    "romaji": "Wakaru! Meccha sore na!",
+    "id_mean": "Paham banget! Bener banget tuh!",
+    "context": "'Sore na' artinya 'bener banget / relate banget', sering dipakai anak muda.",
+    "isFree": false
+  },
+  {
+    "id": "nt_009",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "それ、面白すぎ！",
+    "romaji": "Sore, omoshirosugi!",
+    "id_mean": "Itu kocak/seru banget!",
+    "context": "Menimpali lelucon atau cerita lucu teman.",
+    "isFree": false
+  },
+  {
+    "id": "nt_010",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "ちょっと待って、どういうこと？",
+    "romaji": "Chotto matte, dou iu koto?",
+    "id_mean": "Bentar, maksudnya gimana tuh?",
+    "context": "Dipakai kalau kamu bingung sama alur cerita temanmu.",
+    "isFree": false
+  },
+  {
+    "id": "nt_011",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "何食べる？ラーメンとかどう？",
+    "romaji": "Nani taberu? Raamen toka dou?",
+    "id_mean": "Mau makan apa? Ramen gimana?",
+    "context": "Diskusi santai milih tempat makan bareng teman.",
+    "isFree": false
+  },
+  {
+    "id": "nt_012",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "お腹すいたー、もう限界！",
+    "romaji": "Onaka suita, mou genkai!",
+    "id_mean": "Laper banget, udah nggak kuat nih!",
+    "context": "Ungkapan hiperbola santai kalau udah kelaparan bareng teman.",
+    "isFree": false
+  },
+  {
+    "id": "nt_013",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "何でもいいよ、任せる！",
+    "romaji": "Nandemo ii yo, makaseru!",
+    "id_mean": "Apa aja boleh kok, terserah kamu!",
+    "context": "Kalau kamu ngikut aja pilihan teman soal makan atau main.",
+    "isFree": false
+  },
+  {
+    "id": "nt_014",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "うわ、これ超うまい！",
+    "romaji": "Uwa, kore chou umai!",
+    "id_mean": "Wah, ini enak banget!",
+    "context": "'Chou umai' adalah versi gaul cowok/cewek akrab untuk makanan super enak.",
+    "isFree": false
+  },
+  {
+    "id": "nt_015",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "割り勘でいいよね？",
+    "romaji": "Warikan de ii yo ne?",
+    "id_mean": "Kita patungan / split bill aja ya?",
+    "context": "'Warikan' artinya bayar patungan rata saat makan bareng teman.",
+    "isFree": false
+  },
+  {
+    "id": "nt_016",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "冗談だってば！",
+    "romaji": "Joudan datteba!",
+    "id_mean": "Cuma bercanda kok!",
+    "context": "Ucapkan sambil ketawa biar teman tahu kamu cuma bercanda.",
+    "isFree": false
+  },
+  {
+    "id": "nt_017",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "そんなわけないじゃん！",
+    "romaji": "Sonna wake nai jan!",
+    "id_mean": "Mana mungkin begitu sih!",
+    "context": "Untuk membantah candaan atau tuduhan iseng dari teman.",
+    "isFree": false
+  },
+  {
+    "id": "nt_018",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "確かに！一理あるね",
+    "romaji": "Tashika ni! Ichiri aru ne",
+    "id_mean": "Iya juga ya! Ada benarnya tuh.",
+    "context": "Setuju dengan pendapat teman setelah dipikir-pikir.",
+    "isFree": false
+  },
+  {
+    "id": "nt_019",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "うーん、それはちょっと違うと思うな",
+    "romaji": "Uun, sore wa chotto chigau to omou na",
+    "id_mean": "Hmm, kalau menurutku sih agak beda ya.",
+    "context": "Cara santai dan tidak kaku untuk bilang tidak setuju.",
+    "isFree": false
+  },
+  {
+    "id": "nt_020",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "今度カラオケ行こうよ！",
+    "romaji": "Kondo karaoke ikou yo!",
+    "id_mean": "Kapan-kapan kita karaokean yuk!",
+    "context": "'Kondo' dipakai untuk ajakan di waktu mendatang.",
+    "isFree": false
+  },
+  {
+    "id": "nt_021",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "写真撮っていい？",
+    "romaji": "Shashin totte ii?",
+    "id_mean": "Boleh foto bareng nggak?",
+    "context": "Tanyakan sebelum memotret teman atau momen nongkrong.",
+    "isFree": false
+  },
+  {
+    "id": "nt_022",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "あとでLINEで送るね",
+    "romaji": "Ato de Rain de okuru ne",
+    "id_mean": "Nanti aku kirim lewat LINE ya.",
+    "context": "Di Jepang hampir semua teman akrab berkomunikasi lewat LINE.",
+    "isFree": false
+  },
+  {
+    "id": "nt_023",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "ちょっとトイレ行ってくる",
+    "romaji": "Chotto toire itte kuru",
+    "id_mean": "Bentar ya, ke toilet dulu.",
+    "context": "Izin santai meninggalkan meja sebentar.",
+    "isFree": false
+  },
+  {
+    "id": "nt_024",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "終電やばいかも！",
+    "romaji": "Shuuden yabai kamo!",
+    "id_mean": "Wah, kereta terakhir hampir habis nih!",
+    "context": "'Shuuden' adalah kereta terakhir (biasanya sekitar jam 23:30–00:30).",
+    "isFree": false
+  },
+  {
+    "id": "nt_025",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "今日はすごく楽しかった！",
+    "romaji": "Kyou wa sugoku tanoshikatta!",
+    "id_mean": "Hari ini seru banget!",
+    "context": "Ungkapan senang sebelum bubar dari acara nongkrong.",
+    "isFree": false
+  },
+  {
+    "id": "nt_026",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "そろそろ帰るね",
+    "romaji": "Sorosoro kaeru ne",
+    "id_mean": "Udah mau pulang dulu nih ya.",
+    "context": "Cara natural pamit pulang dari tongkrongan.",
+    "isFree": false
+  },
+  {
+    "id": "nt_027",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "じゃあ、またね！",
+    "romaji": "Jaa, mata ne!",
+    "id_mean": "Oke, sampai ketemu lagi ya!",
+    "context": "Salam perpisahan paling umum antar teman.",
+    "isFree": false
+  },
+  {
+    "id": "nt_028",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "気をつけて帰ってね",
+    "romaji": "Ki wo tsukete kaette ne",
+    "id_mean": "Hati-hati di jalan pulangnya ya.",
+    "context": "Ucapkan saat berpisah dengan teman di stasiun atau depan restoran.",
+    "isFree": false
+  },
+  {
+    "id": "nt_029",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "また連絡するわ！",
+    "romaji": "Mata renraku suru wa!",
+    "id_mean": "Nanti aku kabarin lagi ya!",
+    "context": "Gaya santai mengakhiri obrolan.",
+    "isFree": false
+  },
+  {
+    "id": "nt_030",
+    "category": "Ngobrol Teman",
+    "tab": "Ngobrol Teman",
+    "jp": "ありがとう、助かったよ！",
+    "romaji": "Arigatou, tasukatta yo!",
+    "id_mean": "Makasih banyak ya, kebantu banget!",
+    "context": "Ucapan terima kasih tulus saat teman menolongmu.",
+    "isFree": false
+  }
+]
