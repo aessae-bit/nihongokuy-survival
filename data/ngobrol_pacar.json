@@ -298,5 +298,505 @@
     "id_mean": "Terima kasih juga untuk hari ini.",
     "context": "Ucapan tulus setelah seharian jalan bareng atau ngobrol.",
     "isFree": false
+  },
+  {
+    "id": "np_031",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "今日どうだった？楽しかった？",
+    "romaji": "Kyou dou datta? Tanoshikatta?",
+    "id_mean": "Gimana hari ini? Seru nggak?",
+    "context": "Menanyakan cerita seharian pasangan dengan nada antusias.",
+    "isFree": false
+  },
+  {
+    "id": "np_032",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "仕事（バイト）終わった？",
+    "romaji": "Shigoto (baito) owatta?",
+    "id_mean": "Kerjanya udah selesai?",
+    "context": "Sapaan sore/malam buat ngecek apakah pasangan sudah beres kerja.",
+    "isFree": false
+  },
+  {
+    "id": "np_033",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "もうちょっとで終わるよ！",
+    "romaji": "Mou chotto de owaru yo!",
+    "id_mean": "Sebentar lagi selesai kok!",
+    "context": "Balasan cepat saat pasangan menanyakan kapan beres kerja/tugas.",
+    "isFree": false
+  },
+  {
+    "id": "np_034",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "疲れたなら、少し横になって休んでね",
+    "romaji": "Tsukareta nara, sukoshi yoko ni natte yasunde ne",
+    "id_mean": "Kalau capek, rebahan dan istirahat bentar ya.",
+    "context": "Perhatian lembut saat pasangan baru pulang atau terlihat lelah.",
+    "isFree": false
+  },
+  {
+    "id": "np_035",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "体調大丈夫？無理してない？",
+    "romaji": "Taichou daijoubu? Muri shitenai?",
+    "id_mean": "Kondisi badanmu aman? Nggak maksain diri kan?",
+    "context": "Ucapkan saat pasangan terlihat pucat, kurang tidur, atau sibuk banget.",
+    "isFree": false
+  },
+  {
+    "id": "np_036",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "あったかい飲み物でも飲もうね",
+    "romaji": "Attakai nomimono demo nomou ne",
+    "id_mean": "Minum yang anget-anget yuk biar rileks.",
+    "context": "Perhatian manis saat cuaca dingin atau pasangan lagi stres.",
+    "isFree": false
+  },
+  {
+    "id": "np_037",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "肩揉んであげようか？",
+    "romaji": "Kata monde ageyou ka?",
+    "id_mean": "Mau aku pijitin pundaknya nggak?",
+    "context": "Tawaran manis saat pasangan pegal setelah seharian kerja.",
+    "isFree": false
+  },
+  {
+    "id": "np_038",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "今日すごく暑かったね、水分とってね",
+    "romaji": "Kyou sugoku atsukatta ne, suibun totte ne",
+    "id_mean": "Hari ini panas banget ya, jangan lupa minum air.",
+    "context": "Pengingat perhatian saat musim panas di Jepang.",
+    "isFree": false
+  },
+  {
+    "id": "np_039",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "傘持った？外、雨降ってきたよ",
+    "romaji": "Kasa motta? Soto, ame futte kita yo",
+    "id_mean": "Udah bawa payung? Di luar mulai hujan lho.",
+    "context": "Chat perhatian sebelum pasangan keluar rumah atau pulang.",
+    "isFree": false
+  },
+  {
+    "id": "np_040",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "急に会いたくなっちゃった",
+    "romaji": "Kyuu ni aitaku nacchatta",
+    "id_mean": "Tiba-tiba kangen pengen ketemu deh.",
+    "context": "Ungkapan kangen spontan yang bikin pasangan senyum-senyum sendiri.",
+    "isFree": false
+  },
+  {
+    "id": "np_041",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "今からちょっとだけ会えない？",
+    "romaji": "Ima kara chotto dake aenai?",
+    "id_mean": "Bisa ketemu sebentar aja nggak sekarang?",
+    "context": "Ajakan ketemu mendadak walaupun cuma sebentar.",
+    "isFree": false
+  },
+  {
+    "id": "np_042",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "仕事終わりに駅で待ち合わせしようよ",
+    "romaji": "Shigoto owari ni eki de machiawase shiyou yo",
+    "id_mean": "Nanti ketemuan di stasiun sepulang kerja yuk!",
+    "context": "Ajakan spontan buat pulang bareng atau makan malam.",
+    "isFree": false
+  },
+  {
+    "id": "np_043",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "コンビニでアイス買って行くね",
+    "romaji": "Konbini de aisu katte iku ne",
+    "id_mean": "Aku mampir beli es krim di konbini buat kamu ya.",
+    "context": "Perhatian kecil tapi manis sebelum main ke tempat pasangan.",
+    "isFree": false
+  },
+  {
+    "id": "np_044",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "次のデート、どこ行きたい？",
+    "romaji": "Tsugi no deeto, doko ikitai?",
+    "id_mean": "Kencan berikutnya kamu pengen pergi ke mana?",
+    "context": "Bahas rencana jalan bareng berikutnya.",
+    "isFree": false
+  },
+  {
+    "id": "np_045",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "海でも見に行かない？",
+    "romaji": "Umi demo mi ni ikanai?",
+    "id_mean": "Jalan-jalan lihat laut yuk?",
+    "context": "Ajakan jalan santai buat refreshing berdua.",
+    "isFree": false
+  },
+  {
+    "id": "np_046",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "カフェでのんびりしようよ",
+    "romaji": "Kafe de nonbiri shiyou yo",
+    "id_mean": "Santai-santai di kafe berdua yuk.",
+    "context": "Cocok buat kencan santai sambil ngobrol tanpa buru-buru.",
+    "isFree": false
+  },
+  {
+    "id": "np_047",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "お揃いのもの買おうよ！",
+    "romaji": "Osoroi no mono kaou yo!",
+    "id_mean": "Beli barang couple-an yuk!",
+    "context": "'Osoroi' artinya barang kembaran (gantungan kunci, gelas, jaket, dll).",
+    "isFree": false
+  },
+  {
+    "id": "np_048",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "手をつないでもいい？",
+    "romaji": "Te wo tsunaide mo ii?",
+    "id_mean": "Boleh gandeng tanganmu?",
+    "context": "Kalimat manis saat jalan berdua.",
+    "isFree": false
+  },
+  {
+    "id": "np_049",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "隣に座っていい？",
+    "romaji": "Tonari ni suwatte ii?",
+    "id_mean": "Boleh duduk di sebelahmu?",
+    "context": "Tanyakan lembut saat di kafe, kereta, atau sofa.",
+    "isFree": false
+  },
+  {
+    "id": "np_050",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "頭なでなでして！",
+    "romaji": "Atama nadenade shite!",
+    "id_mean": "Elus-elus kepalaku dong!",
+    "context": "Permintaan manja yang sangat umum antar pasangan di Jepang.",
+    "isFree": false
+  },
+  {
+    "id": "np_051",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "甘えてもいい？",
+    "romaji": "Amaete mo ii?",
+    "id_mean": "Boleh manja-manja sama kamu nggak?",
+    "context": "'Amaeru' berarti bersikap manja ke orang tersayang.",
+    "isFree": false
+  },
+  {
+    "id": "np_052",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "夢にまで出てきちゃったよ",
+    "romaji": "Yume ni made dete kichatta yo",
+    "id_mean": "Kamu sampai kebawa mimpi lho semalam.",
+    "context": "Ucapan manis di pagi hari buat bikin pasangan baper.",
+    "isFree": false
+  },
+  {
+    "id": "np_053",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "声が聞けて安心した",
+    "romaji": "Koe ga kikete anshin shita",
+    "id_mean": "Dengar suaramu bikin aku lega.",
+    "context": "Ucapkan setelah teleponan pas lagi kangen atau khawatir.",
+    "isFree": false
+  },
+  {
+    "id": "np_054",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "笑顔が一番好きだよ",
+    "romaji": "Egao ga ichiban suki da yo",
+    "id_mean": "Aku paling suka lihat senyumanmu.",
+    "context": "Pujian tulus saat pasangan lagi ketawa atau tersenyum.",
+    "isFree": false
+  },
+  {
+    "id": "np_055",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "照れてるの？かわいいね",
+    "romaji": "Tereteru no? Kawaii ne",
+    "id_mean": "Lagi salting ya? Lucu banget sih.",
+    "context": "Godaan manis saat pasangan malu-malu habis dipuji.",
+    "isFree": false
+  },
+  {
+    "id": "np_056",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "ちょっと！他の人見ないでよ〜",
+    "romaji": "Chotto! Hoka no hito minaide yo~",
+    "id_mean": "Ih, jangan lihatin orang lain dong~",
+    "context": "Cemburu imut bernada bercanda saat jalan bareng.",
+    "isFree": false
+  },
+  {
+    "id": "np_057",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "私だけを見ててね",
+    "romaji": "Watashi dake wo mitete ne",
+    "id_mean": "Lihatin aku aja ya.",
+    "context": "Ungkapan manja biar pasangan fokus sama kamu aja.",
+    "isFree": false
+  },
+  {
+    "id": "np_058",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "なんでそんなにモテるの？心配じゃん",
+    "romaji": "Nande sonna ni moteru no? Shinpai jan",
+    "id_mean": "Kok kamu populer banget sih? Kan jadi khawatir.",
+    "context": "Cemburu ringan saat pasangan ramah banget ke orang lain.",
+    "isFree": false
+  },
+  {
+    "id": "np_059",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "浮気したら許さないからね！",
+    "romaji": "Uwaki shitara yurusanai kara ne!",
+    "id_mean": "Kalau macam-macam nggak bakal aku maafin lho!",
+    "context": "Bercandaan posesif ringan ke pasangan.",
+    "isFree": false
+  },
+  {
+    "id": "np_060",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "拗ねちゃったの？ごめんってば",
+    "romaji": "Sunechatta no? Gomen tteba",
+    "id_mean": "Lagi ngambek ya? Maafin deh, jangan ngambek.",
+    "context": "Dipakai saat membujuk pasangan yang lagi cemberut.",
+    "isFree": false
+  },
+  {
+    "id": "np_061",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "仲直りしよう？ね？",
+    "romaji": "Nakanaori shiyou? Ne?",
+    "id_mean": "Baikan yuk? Ya?",
+    "context": "Kalimat lembut untuk mencairkan suasana setelah selisih paham.",
+    "isFree": false
+  },
+  {
+    "id": "np_062",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "いつも私の味方でいてくれてありがとう",
+    "romaji": "Itsumo watashi no mikata de ite kurete arigatou",
+    "id_mean": "Makasih ya selalu ada di pihakku.",
+    "context": "Ucapan terima kasih yang menyentuh saat pasangan selalu mendukungmu.",
+    "isFree": false
+  },
+  {
+    "id": "np_063",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "一緒にいると時間が過ぎるのが早いね",
+    "romaji": "Issho ni iru to jikan ga sugiru no ga hayai ne",
+    "id_mean": "Kalau bareng kamu, waktu rasanya cepet banget berlalu.",
+    "context": "Ucapkan saat momen kencan terasa singkat banget.",
+    "isFree": false
+  },
+  {
+    "id": "np_064",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "帰りたくないな、もう少しだけいようよ",
+    "romaji": "Kaeritakunai na, mou sukoshi dake iyou yo",
+    "id_mean": "Nggak mau pulang ah, di sini sebentar lagi yuk.",
+    "context": "Ungkapan manja pas waktu kencan hampir habis.",
+    "isFree": false
+  },
+  {
+    "id": "np_065",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "バイバイするの寂しいな",
+    "romaji": "Baibai suru no sabishii na",
+    "id_mean": "Sedih rasanya pas harus pisah pulang.",
+    "context": "Ucapkan di stasiun sebelum berpisah pulang.",
+    "isFree": false
+  },
+  {
+    "id": "np_066",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "明日も会えるの楽しみにしてるね",
+    "romaji": "Ashita mo aeru no tanoshimi ni shiteru ne",
+    "id_mean": "Aku nggak sabar ketemu kamu lagi besok.",
+    "context": "Bikin pasangan makin semangat menyambut hari esok.",
+    "isFree": false
+  },
+  {
+    "id": "np_067",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "ねえねえ、ちょっと聞いてよ！",
+    "romaji": "Nee nee, chotto kiite yo!",
+    "id_mean": "Eh eh, dengerin aku cerita bentar dong!",
+    "context": "Pembuka obrolan santai saat mau curhat atau cerita hal seru.",
+    "isFree": false
+  },
+  {
+    "id": "np_068",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "変顔しないでよ、笑っちゃうじゃん！",
+    "romaji": "Hengao shinaide yo, waracchau jan!",
+    "id_mean": "Jangan pasang muka aneh dong, kan jadi ketawa!",
+    "context": "Bercandaan ringan saat video call atau foto bareng.",
+    "isFree": false
+  },
+  {
+    "id": "np_069",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "そういうところ、本当に好き",
+    "romaji": "Sou iu tokoro, hontou ni suki",
+    "id_mean": "Sisi kamu yang kayak gitu tuh yang bikin aku suka banget.",
+    "context": "Apresiasi tulus atas kebiasaan baik atau sifat lucu pasangan.",
+    "isFree": false
+  },
+  {
+    "id": "np_070",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "今日もいい匂いがするね",
+    "romaji": "Kyou mo ii nioi ga suru ne",
+    "id_mean": "Hari ini kamu wangi banget deh.",
+    "context": "Pujian sederhana yang langsung bikin pasangan salting.",
+    "isFree": false
+  },
+  {
+    "id": "np_071",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "お腹すいた〜、何か作ってあげようか？",
+    "romaji": "Onaka suita~, nani ka tsukutte ageyou ka?",
+    "id_mean": "Laper nih~, mau aku masakin sesuatu?",
+    "context": "Tawaran manis saat lagi di rumah bareng.",
+    "isFree": false
+  },
+  {
+    "id": "np_072",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "料理してくれてありがとう、超おいしい！",
+    "romaji": "Ryouri shite kurete arigatou, chou oishii!",
+    "id_mean": "Makasih udah masakin, enak banget!",
+    "context": "Pujian wajib kalau pasangan sudah repot-repot masak buat kamu.",
+    "isFree": false
+  },
+  {
+    "id": "np_073",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "電話繋いだまま寝てもいい？",
+    "romaji": "Denwa tsunaida mama nete mo ii?",
+    "id_mean": "Boleh tidur sambil teleponnya tetep nyala nggak?",
+    "context": "Kebiasaan 'neochi denwa' yang romantis saat LDR atau beda tempat.",
+    "isFree": false
+  },
+  {
+    "id": "np_074",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "眠くなってきちゃった、声だけ聞いてるね",
+    "romaji": "Nemuku natte kichatta, koe dake kiiteru ne",
+    "id_mean": "Udah mulai ngantuk nih, aku dengerin suaramu aja ya.",
+    "context": "Ucapkan saat sudah ngantuk di tengah telepon malam.",
+    "isFree": false
+  },
+  {
+    "id": "np_075",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "〇〇ちゃん、こっちおいで",
+    "romaji": "[Nama]-chan, kocchi oide",
+    "id_mean": "Sayang / [Nama]-chan, sini deh.",
+    "context": "Panggilan sayang kasual (ganti 〇〇 dengan nama panggilan pasanganmu).",
+    "isFree": false
+  },
+  {
+    "id": "np_076",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "〇〇くんって本当に優しいね",
+    "romaji": "[Nama]-kun tte hontou ni yasashii ne",
+    "id_mean": "Sayang / [Nama]-kun baik banget deh.",
+    "context": "Panggilan sayang kasual untuk pasangan cowok (ganti 〇〇 dengan namanya).",
+    "isFree": false
+  },
+  {
+    "id": "np_077",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "ビデオ通話にしない？顔見たい！",
+    "romaji": "Bideo tsuuwa ni shinai? Kao mitai!",
+    "id_mean": "Video call yuk? Pengen lihat mukamu!",
+    "context": "Ajakan video call saat kangen banget.",
+    "isFree": false
+  },
+  {
+    "id": "np_078",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "スタンプだけで返さないでよ〜",
+    "romaji": "Sutanpu dake de kaesanaide yo~",
+    "id_mean": "Jangan balas pakai stiker doang dong~",
+    "context": "Godaan ringan di chat LINE/WhatsApp kalau pasangan balas singkat.",
+    "isFree": false
+  },
+  {
+    "id": "np_079",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "何があってもそばにいるからね",
+    "romaji": "Nani ga atte mo soba ni iru kara ne",
+    "id_mean": "Apa pun yang terjadi, aku bakal selalu di sampingmu.",
+    "context": "Kalimat penguat saat pasangan lagi sedih atau punya masalah.",
+    "isFree": false
+  },
+  {
+    "id": "np_080",
+    "category": "Ngobrol Pacar",
+    "tab": "Ngobrol Pacar",
+    "jp": "世界で一番大好きだよ",
+    "romaji": "Sekai de ichiban daisuki da yo",
+    "id_mean": "Aku paling sayang sama kamu sedunia.",
+    "context": "Ungkapan cinta penuh yang manis di momen spesial atau sebelum tidur.",
+    "isFree": false
   }
 ]
